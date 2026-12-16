@@ -89,11 +89,13 @@ def render():
     fig.add_trace(go.Scatter(x=ind.index, y=ind["Close"], name="Close", line=dict(color=BANK_COLORS[bank], width=2)), 1, 1)
     fig.add_trace(go.Scatter(x=ind.index, y=ind["SMA_fast"], name=f"SMA {fast}", line=dict(color="#191919", width=1.5)), 1, 1)
     fig.add_trace(go.Scatter(x=ind.index, y=ind["SMA_slow"], name=f"SMA {slow}", line=dict(color=NEUTRAL, width=1.5, dash="dot")), 1, 1)
-    sig = ae.signals_from_position(bt["position"]).shift(-1).fillna(False)   # position changes the day after the signal
+    # position changes the day after the signal -> shift back to the signal day
+    sig = ae.signals_from_position(bt["position"]).shift(-1).fillna(False).astype(bool)
     px = ind["Close"].reindex(sig.index)
-    fig.add_trace(go.Scatter(x=sig.index[sig["buy"]], y=px[sig["buy"]], mode="markers", name="Buy",
+    buy, sell = sig["buy"].to_numpy(dtype=bool), sig["sell"].to_numpy(dtype=bool)
+    fig.add_trace(go.Scatter(x=sig.index[buy], y=px.to_numpy()[buy], mode="markers", name="Buy",
                              marker=dict(symbol="triangle-up", size=11, color="#008a17", line=dict(color="white", width=1))), 1, 1)
-    fig.add_trace(go.Scatter(x=sig.index[sig["sell"]], y=px[sig["sell"]], mode="markers", name="Sell",
+    fig.add_trace(go.Scatter(x=sig.index[sell], y=px.to_numpy()[sell], mode="markers", name="Sell",
                              marker=dict(symbol="triangle-down", size=11, color="#ec4647", line=dict(color="white", width=1))), 1, 1)
     fig.add_trace(go.Bar(x=ind.index, y=ind["MACD_hist"], name="MACD hist", marker_color=NEUTRAL, showlegend=False), 2, 1)
     fig.add_trace(go.Scatter(x=ind.index, y=ind["MACD"], name="MACD", line=dict(color="#191919", width=1.5)), 2, 1)
