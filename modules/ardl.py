@@ -8,7 +8,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from modules.common import BANK_COLORS, data_or_stop, footer, header, name, style
+from modules.common import BANK_COLORS, data_or_stop, download_csv, footer, header, name, style
 from utils.config import BANKS, FACTORS
 from utils.data import aligned_factors, simple_returns, slice_window
 from utils import ardl_engine as ae
@@ -85,6 +85,7 @@ def render():
               "Conclusion": s["verdict"]}
         for lab, s in res.items()}).astype(str)
     st.dataframe(summary, width="stretch")
+    download_csv(summary, f"ardl_summary_{name(bank).replace(' ', '_')}.csv")
 
     c1, c2 = st.columns(2)
     lr = pd.DataFrame({lab: s["long_run"] for lab, s in res.items()})
@@ -145,5 +146,6 @@ def render():
     gt = ae.granger_table(rets[bank], rets[list(FACTORS)])
     gt.index = [FACTORS[i] for i in gt.index]
     st.dataframe(gt.style.format({"p-value": "{:.4f}"}), width="stretch")
+    download_csv(gt, f"granger_{name(bank).replace(' ', '_')}.csv")
     st.caption("'Yes' means past factor returns help predict the bank's return beyond its own past.")
     footer()

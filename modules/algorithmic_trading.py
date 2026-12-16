@@ -9,7 +9,7 @@ import plotly.graph_objects as go
 import streamlit as st
 from plotly.subplots import make_subplots
 
-from modules.common import (BANK_COLORS, NEUTRAL, data_or_stop, footer, header, name,
+from modules.common import (BANK_COLORS, NEUTRAL, data_or_stop, download_csv, footer, header, name,
                             rf_input, style, window_selector)
 from utils.config import BANKS
 from utils.data import slice_window
@@ -74,7 +74,9 @@ def render():
                       "Strategy max DD (%)": b["Max Drawdown (%)"],
                       "Buy & Hold return (%)": bh["Annualised Return (%)"], "Buy & Hold Sharpe": bh["Sharpe Ratio"],
                       "Beats Buy & Hold?": "✅ Yes" if b["Sharpe Ratio"] > bh["Sharpe Ratio"] else "❌ No"})
-    st.dataframe(pd.DataFrame(board).set_index("Bank").style.format(precision=2), width="stretch")
+    board_df = pd.DataFrame(board).set_index("Bank")
+    st.dataframe(board_df.style.format(precision=2), width="stretch")
+    download_csv(board_df, f"algo_leaderboard_{label.split()[0]}.csv")
 
     # --- Single bank deep dive ---
     st.subheader("Bank deep-dive")
@@ -116,6 +118,7 @@ def render():
     st.plotly_chart(style(fig, 440, "Value of ₹1"), width="stretch")
     st.dataframe(table.style.format(precision=2).highlight_max(subset=["Sharpe Ratio"], color="#d6ecff"),
                  width="stretch")
+    download_csv(table, f"algo_{name(bank).replace(' ', '_')}_strategies.csv")
 
     # --- Algo portfolio ---
     st.subheader("Algo portfolio — the 4 banks, each traded with its best strategy")
@@ -137,6 +140,54 @@ def render():
         "Equal-weight buy & hold": ae.performance(bh_port, pd.Series(1, index=bh_port.index), rf),
     }).T.drop(columns=["Trades", "Time in Market (%)", "Win Rate (%)"])
     st.dataframe(comp.style.format(precision=2), width="stretch")
-    st.warning("Backtests are in-sample: the best strategy is picked using the same data it is judged on, "
-               "so live results are usually weaker. Costs, slippage and taxes reduce returns further.")
+    download_csv(comp, "algo_portfolio_vs_buy_hold.csv")
+    st.warning("The results above are in-sample: the best strategy is picked using the same data it is judged on. "
+               "The out-of-sample test below removes that bias.")
+
+    # --- Out-of-sample (walk-forward) test ---
+    st.subheader("Out-of-sample test — choose on the past, judge on the future")
+    st.caption("Step 1: pick each bank's strategy using ONLY the training period. "
+               "Step 2: measure that same strategy on the later test period it has never seen.")
+    split = st.date_input("Train / test split date", value=pd.Timestamp("2025-01-01"),
+                          min_value=pd.Timestamp("2022-06-01"), max_value=close.index.max() - pd.Timedelta(days=90),
+                          key="oos_split")
+    oos_rows, oos_sleeves, oos_bh = [], {}, {}
+    for t in BANKS:
+        o = ae.out_of_sample(close[t].dropna(), volume[t] if t in volume else None, rf, split, cost, **params)
+        c = o["chosen"]
+        tr, te = o["train"], o["test"]
+        bh = te.loc["Buy & Hold (benchmark)"]
+        oos_rows.append({"Bank": name(t), "Strategy chosen on training data": c,
+                         "Train Sharpe": tr.loc[c, "Sharpe Ratio"],
+                         "Test Sharpe": te.loc[c, "Sharpe Ratio"],
+                         "Test return (%)": te.loc[c, "Annualised Return (%)"],
+                         "Test max DD (%)": te.loc[c, "Max Drawdown (%)"],
+                         "Buy & Hold test Sharpe": bh["Sharpe Ratio"],
+                         "Buy & Hold test return (%)": bh["Annualised Return (%)"],
+                         "Beats Buy & Hold out of sample?": "✅ Yes" if te.loc[c, "Sharpe Ratio"] > bh["Sharpe Ratio"] else "❌ No",
+                         "Best in hindsight": o["hindsight_best"]})
+        oos_sleeves[t] = o["test_curves"][c]["strategy"]
+        oos_bh[t] = o["test_curves"][c]["ret"]
+    oos_df = pd.DataFrame(oos_rows).set_index("Bank")
+    st.dataframe(oos_df.style.format(precision=2), width="stretch")
+    download_csv(oos_df, "algo_out_of_sample.csv")
+
+    oa = pd.DataFrame(oos_sleeves).fillna(0).mean(axis=1)
+    ob = pd.DataFrame(oos_bh).fillna(0).mean(axis=1)
+    fig = go.Figure()
+    fig.add_trace(go.Scatter(x=oa.index, y=(1 + oa).cumprod(), name="Algo portfolio (out of sample)",
+                             line=dict(color="#6a4ce2", width=2.5)))
+    fig.add_trace(go.Scatter(x=ob.index, y=(1 + ob).cumprod(), name="Equal-weight buy & hold",
+                             line=dict(color="#191919", width=2, dash="dot")))
+    fig.update_layout(title=f"Test period from {pd.Timestamp(split):%d-%b-%Y}: growth of ₹1")
+    st.plotly_chart(style(fig, 380, "Value of ₹1"), width="stretch")
+    oos_comp = pd.DataFrame({
+        "Algo portfolio (out of sample)": ae.performance(oa, pd.Series(1, index=oa.index), rf),
+        "Equal-weight buy & hold": ae.performance(ob, pd.Series(1, index=ob.index), rf),
+    }).T.drop(columns=["Trades", "Time in Market (%)", "Win Rate (%)"])
+    st.dataframe(oos_comp.style.format(precision=2), width="stretch")
+    wins = (oos_df["Beats Buy & Hold out of sample?"] == "✅ Yes").sum()
+    st.info(f"**Out of sample, the rule chosen on past data beat buy-and-hold for {wins} of 4 banks.** "
+            "Where the in-sample winner differs from the strategy that worked best in the test period, "
+            "past performance did not persist — a key caution for anyone trading on backtests.")
     footer()

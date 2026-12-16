@@ -90,11 +90,18 @@ def line_chart(df: pd.DataFrame, title: str, y_title: str, pct: bool = False):
     return style(fig, y_title=y_title)
 
 
+def download_csv(df: pd.DataFrame, filename: str, label: str = "⬇️ Download as CSV"):
+    """Download button for any results table (bank tickers replaced by names)."""
+    out = df.rename(index=lambda t: name(t) if isinstance(t, str) else t)
+    st.download_button(label, out.to_csv().encode("utf-8"), file_name=filename,
+                       mime="text/csv", key=f"dl_{filename}")
+
+
 def fmt_table(df: pd.DataFrame, digits: int = 2):
     return df.rename(index=lambda t: name(t)).style.format(precision=digits, na_rep="–")
 
 
 def footer():
     st.divider()
-    st.caption(f"{APP_NAME} · {GROUP_NAME} · Mentor: {MENTOR} · {SCHOOL} · {UNIVERSITY}. "
+    st.caption(f"{APP_NAME} · {GROUP_NAME} · Mentor: {MENTOR} · {SCHOOL}. "
                "For educational purposes only — not investment advice.")

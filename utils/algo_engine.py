@@ -127,6 +127,37 @@ def evaluate_all(close: pd.Series, volume: pd.Series | None, rf: float, cost_bps
     return ind.loc[start:], positions, curves, table
 
 
+def out_of_sample(close: pd.Series, volume: pd.Series | None, rf: float, split_date,
+                  cost_bps: float = 10.0, **kw):
+    """
+    Walk-forward test. Indicators only use past prices, so signals are computed
+    once on the full series; performance is then measured separately on the
+    training period (used to PICK the strategy) and the test period (unseen).
+    """
+    split_date = pd.Timestamp(split_date)
+    ind = indicators(close, volume, **{k: v for k, v in kw.items() if k in ("fast", "slow", "signal", "rsi_n")})
+    positions = strategy_positions(ind, **{k: v for k, v in kw.items() if k in ("rsi_low", "rsi_high")})
+    start = ind["SMA_slow"].first_valid_index()
+    train_perf, test_perf, test_curves = {}, {}, {}
+    for nm, pos in positions.items():
+        bt = backtest(close.loc[start:], pos.loc[start:], cost_bps)
+        tr, te = bt.loc[:split_date - pd.Timedelta(days=1)], bt.loc[split_date:]
+        if len(tr) < 30 or len(te) < 20:
+            continue
+        train_perf[nm] = performance(tr["strategy"], tr["position"], rf)
+        test_perf[nm] = performance(te["strategy"], te["position"], rf)
+        test_curves[nm] = te
+    te = next(iter(test_curves.values()))
+    tr_bh = backtest(close.loc[start:], pd.Series(1.0, index=close.loc[start:].index), 0).loc[:split_date - pd.Timedelta(days=1)]
+    train_perf["Buy & Hold (benchmark)"] = performance(tr_bh["ret"], pd.Series(1, index=tr_bh.index), rf)
+    test_perf["Buy & Hold (benchmark)"] = performance(te["ret"], pd.Series(1, index=te.index), rf)
+    train_t, test_t = pd.DataFrame(train_perf).T, pd.DataFrame(test_perf).T
+    chosen = train_t.drop("Buy & Hold (benchmark)")["Sharpe Ratio"].astype(float).idxmax()
+    hindsight = test_t.drop("Buy & Hold (benchmark)")["Sharpe Ratio"].astype(float).idxmax()
+    return {"train": train_t, "test": test_t, "chosen": chosen, "hindsight_best": hindsight,
+            "test_curves": test_curves}
+
+
 def signals_from_position(pos: pd.Series) -> pd.DataFrame:
     """Buy/Sell markers where the position changes."""
     chg = pos.diff().fillna(0)

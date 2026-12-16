@@ -8,7 +8,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from modules.common import NEUTRAL, footer, header, style
+from modules.common import NEUTRAL, download_csv, footer, header, style
 from utils import ml_engine as me
 
 MODEL_COLORS = {"Logistic Regression": "#257de0", "Decision Tree": "#f47230", "Random Forest": "#00b894"}
@@ -62,6 +62,7 @@ def render():
         st.dataframe(out["table_youden"][cols + ["5-fold CV AUC"]].style.format(precision=3)
                      .highlight_max(subset=["AUC", "F1", "5-fold CV AUC"], color="#d6ecff"), width="stretch")
         st.caption("Youden's J = Sensitivity + Specificity − 1 is maximised to choose the cut-off.")
+        download_csv(out["table_youden"], "german_credit_model_comparison.csv")
     with t2:
         st.dataframe(out["table_05"][cols].style.format(precision=3), width="stretch")
 
@@ -101,6 +102,7 @@ def render():
     st.subheader("4 · Gain & lift table")
     gm = st.selectbox("Model", list(out["models"]), index=list(out["models"]).index(best), key="gain_m")
     st.dataframe(out["models"][gm]["gain"].style.format(precision=2), width="stretch")
+    download_csv(out["models"][gm]["gain"], f"gain_lift_{gm.replace(' ', '_')}.csv")
 
     st.subheader("5 · What drives credit risk?")
     i1, i2 = st.columns(2)

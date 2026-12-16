@@ -2,7 +2,7 @@
 
 **Banking Stocks Reliability in Trading — Application of Analytics**
 
-Financial Analytics project · MBA Trimester V · **School of Business Management (SBM), SVKM's NMIMS University, Bengaluru**
+Financial Analytics project · MBA Trimester V · **NMIMS Bengaluru**
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@ Financial Analytics project · MBA Trimester V · **School of Business Managemen
 | **Mentor** | Dr. Neha Chhabra Roy |
 | **Team** | Aarushi Chand (G002) · Preethi Jain (G038) · Arpita Garg (G012) · Sunayana K (G054) · Gayathri Prakash (G021) |
 | **Banks** | **Bandhan Bank** (assigned) · ICICI Bank · Kotak Mahindra Bank · Axis Bank |
-| **Live app** | https://bankpulseanalytics-nmims.streamlit.app/ 
+| **Live app** | https://bankpulseanalytics-nmims.streamlit.app/ |
 
 Built on the class template [`JOS-RE/fin-app-tutorial`](https://github.com/JOS-RE/fin-app-tutorial) (Streamlit + Yahoo Finance).
 
@@ -20,12 +20,16 @@ Built on the class template [`JOS-RE/fin-app-tutorial`](https://github.com/JOS-R
 
 | Module | What it covers |
 |---|---|
-| 🏦 **Bank Overview (As-Is)** | Rebased prices, annualised return/volatility, Sharpe, Sortino, VaR & CVaR (95%), beta vs Nifty 50, max drawdown, rolling volatility, GARCH(1,1) volatility persistence |
-| 📈 **Portfolio Optimisation** | Correlation, 5,000 random portfolios, efficient frontier, **minimum-risk**, **maximum-Sharpe** and **maximum-return (target-risk)** portfolios, risk contribution, drawdowns, **economic-event impact** (Russia–Ukraine, RBI hikes/cuts, SVB, 2024 election) |
+| 🏠 **Home** | Live market strip (latest close and daily change for the 4 banks, Nifty 50 and Nifty Bank) |
+| 🏦 **Bank Overview (As-Is)** | Rebased prices, annualised return/volatility, Sharpe, Sortino, VaR & CVaR (95%), beta vs Nifty 50, max drawdown, rolling volatility, **rolling beta and correlation**, GARCH(1,1), Bloomberg fundamentals FY17–FY26 |
+| 📈 **Portfolio Optimisation** | Correlation, 5,000 random portfolios, efficient frontier, **minimum-risk**, **maximum-Sharpe** and **maximum-return (target-risk)** portfolios, risk contribution, **build-your-own portfolio** with live comparison, drawdowns, **economic-event impact** (Russia–Ukraine, RBI hikes/cuts, SVB, 2024 election) |
 | ⏳ **ARDL — Short & Long Run** | ADF unit-root tests, **ARDL with AIC lag selection on 1-year and 5-year data**, error-correction form (short-run δ, long-run θ, speed of adjustment α), **Pesaran bounds test**, **Koyck distributed lag** (λ, mean & median lag), Granger causality |
-| 🤖 **Algorithmic Trading** | SMA 12/26 crossover (long-flat & long-short), MACD, RSI mean-reversion, volume-confirmed SMA, combined strategy; no-look-ahead backtest with costs; best strategy per bank; **algo-driven 4-bank portfolio** vs buy-and-hold |
+| 🤖 **Algorithmic Trading** | SMA 12/26 crossover (long-flat & long-short), MACD, RSI mean-reversion, volume-confirmed SMA, combined strategy; no-look-ahead backtest with costs; best strategy per bank; **algo-driven 4-bank portfolio** vs buy-and-hold; **out-of-sample (walk-forward) test** |
+| 🔮 **ML Stock Predictor** | Logistic Regression vs Decision Tree vs Random Forest predicting next-day direction of each bank; chronological train/test split, time-series CV, ML trading rule vs buy-and-hold, feature importance |
 | 🧠 **German Credit ML** | Logistic Regression vs Decision Tree vs Random Forest: EDA, confusion matrices, sensitivity/specificity/F1, ROC-AUC, Youden cut-off, gain & lift, variable importance, tree rules |
 | 💡 **Investor Advice** | Weighted scorecard combining portfolio, risk and algo evidence → recommendation per bank |
+
+Every results table has a **Download as CSV** button.
 
 Economic factors used: Nifty 50, Nifty Bank, USD/INR, Brent crude, India VIX (daily, Yahoo Finance).
 
@@ -41,6 +45,7 @@ utils/
   ardl_engine.py           ← ADF, ARDL/UECM, bounds test, Koyck, Granger
   algo_engine.py           ← indicators, strategies, backtester
   ml_engine.py             ← German Credit 3-model pipeline
+  stock_ml_engine.py       ← next-day direction predictor for the 4 banks
 fetch_data.py              ← saves a data snapshot to data/ (backup for the viva)
 data/                      ← prices.csv / volume.csv snapshot (+ optional fundamentals.csv)
 ml/

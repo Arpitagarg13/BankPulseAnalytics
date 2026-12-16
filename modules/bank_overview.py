@@ -9,9 +9,9 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from modules.common import (BANK_COLORS, data_or_stop, fmt_table, footer, header,
+from modules.common import (BANK_COLORS, NEUTRAL, data_or_stop, download_csv, fmt_table, footer, header,
                             line_chart, name, rf_input, style, window_selector)
-from utils.config import BANKS, MARKET_INDEX
+from utils.config import BANKS, EVENTS, MARKET_INDEX
 from utils.data import bank_prices, simple_returns, slice_window
 from utils.portfolio_engine import metrics_table
 
@@ -58,7 +58,9 @@ def render():
                                "Growth of ₹100 invested (rebased)", "Value (₹)"), width="stretch")
 
     st.subheader("Risk & return profile")
-    st.dataframe(fmt_table(metrics_table(rets, rf, mkt)), width="stretch")
+    risk_tab = metrics_table(rets, rf, mkt)
+    st.dataframe(fmt_table(risk_tab), width="stretch")
+    download_csv(risk_tab, f"bank_risk_return_{label.split()[0]}.csv")
     with st.expander("How to read this table"):
         st.markdown(
             "- **Sharpe** = excess return per unit of total risk; **Sortino** uses downside risk only.\n"
@@ -70,6 +72,29 @@ def render():
     st.subheader("Rolling 30-day annualised volatility")
     st.plotly_chart(line_chart(rets.rolling(30).std() * np.sqrt(252), "", "Volatility (%)", pct=True),
                     width="stretch")
+
+    # --- Rolling beta & correlation ---
+    st.subheader("Rolling 60-day beta and correlation")
+    win = st.select_slider("Rolling window (trading days)", [30, 60, 90, 120], 60, key="ov_roll")
+    rb1, rb2 = st.columns(2)
+    if mkt is not None:
+        joined = rets.join(mkt.rename("_mkt"), how="inner").dropna()   # same trading days only
+        m = joined["_mkt"]
+        betas = pd.DataFrame({t: joined[t].rolling(win).cov(m) / m.rolling(win).var() for t in rets})
+        fig = line_chart(betas, f"Rolling {win}-day beta vs Nifty 50", "Beta")
+        fig.add_hline(y=1, line=dict(color=NEUTRAL, dash="dash", width=1))
+        rb1.plotly_chart(fig, width="stretch")
+    pairs = [(a, b) for i, a in enumerate(rets.columns) for b in rets.columns[i + 1:]]
+    avg_corr = sum(rets[a].rolling(win).corr(rets[b]) for a, b in pairs) / len(pairs)
+    fig = go.Figure(go.Scatter(x=avg_corr.index, y=avg_corr, mode="lines", name="Average pairwise correlation",
+                               line=dict(color="#6a4ce2", width=2), hovertemplate="%{y:.2f}"))
+    for d, lab in EVENTS:
+        if avg_corr.index.min() <= pd.Timestamp(d) <= avg_corr.index.max():
+            fig.add_vline(x=pd.Timestamp(d), line=dict(color="rgba(128,128,128,0.4)", dash="dash"))
+    fig.update_layout(title=f"Average {win}-day correlation among the 4 banks (dashed = events)")
+    rb2.plotly_chart(style(fig, 420, "Correlation"), width="stretch")
+    st.caption("Beta above 1 = the bank amplifies market moves. When correlation spikes (often around shocks), "
+               "diversification across these banks gives less protection exactly when it is needed.")
 
     st.subheader("GARCH(1,1) volatility model")
     g1, g2 = st.columns([1, 1])
@@ -108,6 +133,8 @@ def render():
             [m for m in default if m in fund.columns] + ["Cost-to-Income (%)", "P/B (x)"]]
         st.markdown(f"**Latest year ({fund['Fiscal Year'].max()}) snapshot**")
         st.dataframe(latest.style.format(precision=2, na_rep="–"), width="stretch")
+        download_csv(fund.set_index(["Bank", "Fiscal Year"]), "bank_fundamentals_FY17_FY26.csv",
+                     "⬇️ Download full fundamentals (CSV)")
         st.caption("Source: Bloomberg Terminal (Division B compiled data). Kotak ratios rescaled from decimals to %; "
                    "Kotak stock volatility (constant placeholder) and ICICI FY22 LCR (508%, outlier) set to missing.")
         with st.expander("Full fundamentals table"):

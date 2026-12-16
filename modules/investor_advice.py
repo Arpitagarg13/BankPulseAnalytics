@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-from modules.common import data_or_stop, footer, header, name, rf_input
+from modules.common import data_or_stop, download_csv, footer, header, name, rf_input
 from utils.config import BANKS, MARKET_INDEX
 from utils.data import bank_prices, simple_returns, slice_window
 from utils import algo_engine as ae
@@ -66,6 +66,7 @@ def render():
     st.dataframe(raw.rename(index=name).style.format(precision=2)
                  .background_gradient(subset=["Composite score (out of 4)"], cmap="Blues"),
                  width="stretch")
+    download_csv(raw, "investor_scorecard.csv")
     st.caption("Each metric is ranked 1 (worst) to 4 (best) across the four banks, then weighted. "
                "Weights are editable in modules/investor_advice.py.")
 

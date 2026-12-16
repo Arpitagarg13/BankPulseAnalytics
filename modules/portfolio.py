@@ -9,7 +9,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from modules.common import (BANK_COLORS, NEUTRAL, data_or_stop, fmt_table, footer, header,
+from modules.common import (BANK_COLORS, NEUTRAL, data_or_stop, download_csv, fmt_table, footer, header,
                             line_chart, name, rf_input, style, window_selector)
 from utils.config import BANKS, EVENTS, MARKET_INDEX
 from utils.data import bank_prices, simple_returns, slice_window
@@ -62,8 +62,46 @@ def render():
                           for k, w in ports.items()}).T
 
     st.subheader("Optimal portfolios")
-    st.dataframe(pd.concat([weights.add_suffix(" weight (%)"), stats], axis=1).style.format(precision=2),
-                 width="stretch")
+    opt_table = pd.concat([weights.add_suffix(" weight (%)"), stats], axis=1)
+    st.dataframe(opt_table.style.format(precision=2), width="stretch")
+    download_csv(opt_table, f"optimal_portfolios_{label.split()[0]}.csv")
+
+    # --- Build your own portfolio ---
+    st.subheader("🧮 Build your own portfolio")
+    st.caption("Set any weights (they are rescaled to add up to 100%) and compare with the optimised portfolios.")
+    sc = st.columns(len(tickers))
+    raw_w = np.array([sc[i].slider(name(t), 0, 100, 25, 5, key=f"pf_user_{t}") for i, t in enumerate(tickers)],
+                     dtype=float)
+    if raw_w.sum() == 0:
+        st.warning("All weights are zero — set at least one bank above 0%.")
+        w_user = w_eq
+    else:
+        w_user = raw_w / raw_w.sum()
+    st.caption("Normalised weights: " + " · ".join(f"{name(t)} {w:.0%}" for t, w in zip(tickers, w_user)))
+    compare = {"Your portfolio": w_user, "Minimum Risk": w_min, "Maximum Sharpe": w_sharpe}
+    user_rets = pd.DataFrame({k: rets.values @ w for k, w in compare.items()}, index=rets.index)
+    user_tab = pe.metrics_table(user_rets, rf)[["Annualised Return (%)", "Annualised Volatility (%)", "Sharpe Ratio",
+                                                "Sortino Ratio", "Max Drawdown (%)", "Daily VaR 95% (%)",
+                                                "Daily CVaR/ES 95% (%)"]]
+    b1, b2 = st.columns([1, 1])
+    with b1:
+        r_u, v_u, s_u = pe.port_stats(w_user, mu, cov, rf)
+        k1, k2, k3 = st.columns(3)
+        k1.metric("Expected return", f"{r_u:.1%}", f"{r_u - pe.port_stats(w_sharpe, mu, cov, rf)[0]:+.1%} vs Max Sharpe")
+        k2.metric("Volatility", f"{v_u:.1%}", f"{v_u - pe.port_stats(w_min, mu, cov, rf)[1]:+.1%} vs Min Risk",
+                  delta_color="inverse")
+        k3.metric("Sharpe ratio", f"{s_u:.2f}", f"{s_u - pe.port_stats(w_sharpe, mu, cov, rf)[2]:+.2f} vs Max Sharpe")
+        st.dataframe(user_tab.style.format(precision=2), width="stretch")
+        download_csv(user_tab, "your_portfolio_comparison.csv")
+    with b2:
+        uw = (1 + user_rets).cumprod()
+        fig = go.Figure()
+        for col, colr in zip(uw.columns, ["#6a4ce2", NEUTRAL, "#191919"]):
+            fig.add_trace(go.Scatter(x=uw.index, y=uw[col], name=col, mode="lines",
+                                     line=dict(color=colr, width=2.5 if col == "Your portfolio" else 1.5,
+                                               dash=None if col == "Your portfolio" else "dot")))
+        fig.update_layout(title="Growth of ₹1 — your portfolio vs optimised")
+        st.plotly_chart(style(fig, 360, "Value of ₹1"), width="stretch")
 
     # --- Efficient frontier ---
     rand, _ = pe.random_portfolios(mu, cov, rf, n_random)
@@ -126,7 +164,9 @@ def render():
             fig.add_vline(x=pd.Timestamp(d), line=dict(color="rgba(128,128,128,0.4)", dash="dash"))
     fig.update_layout(title="Growth of ₹1 (dashed lines = economic events)")
     st.plotly_chart(style(fig, 420, "Value of ₹1"), width="stretch")
-    st.dataframe(pe.metrics_table(port_rets.dropna(), rf).style.format(precision=2), width="stretch")
+    hist_tab = pe.metrics_table(port_rets.dropna(), rf)
+    st.dataframe(hist_tab.style.format(precision=2), width="stretch")
+    download_csv(hist_tab, f"portfolio_performance_{label.split()[0]}.csv")
 
     st.subheader("Drawdowns")
     st.plotly_chart(line_chart(pe.drawdown_series(rets), "", "Drawdown (%)", pct=True), width="stretch")
@@ -139,4 +179,5 @@ def render():
     else:
         st.dataframe(ev.rename(columns=name).style.format("{:+.2f}%").background_gradient(cmap="RdBu", vmin=-10, vmax=10),
                      width="stretch")
+        download_csv(ev.rename(columns=name), "event_impact.csv")
     footer()
