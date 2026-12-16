@@ -1,1 +1,0 @@
-# FINA Template - Utility Functions

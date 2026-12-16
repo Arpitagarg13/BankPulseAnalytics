@@ -1,0 +1,801 @@
+CHK_ACCT,Check ACCT,Duration,Credit History,Credit Amount,Balance in Savings A/C,Employment,Install_rate,Marital status,Present Resident,Age,Other installment,Num_Credits,Job,Credit classification,Credit class
+0DM,1,6,critical,1169,unknown,over-seven,4,Single,4,67,1,2,Unskilled,good,1
+less-200DM,0,48,all-paid-duly,5951,less100DM,four-years,2,female-divorced,2,22,0,1,skilled,bad,0
+no-account,0,12,critical,2096,less100DM,seven-years,2,Single,3,49,0,1,Unskilled,good,1
+0DM,1,42,all-paid-duly,7882,less100DM,seven-years,2,Single,4,45,0,1,skilled,good,1
+0DM,1,24,delay,4870,less100DM,four-years,3,Single,4,53,1,2,skilled,bad,0
+no-account,0,36,all-paid-duly,9055,unknown,four-years,2,Single,4,35,0,1,Unskilled,good,1
+no-account,0,24,all-paid-duly,2835,Between 500 and 1000 DM,over-seven,3,Single,4,53,0,1,skilled,good,1
+less-200DM,0,36,all-paid-duly,6948,less100DM,four-years,2,Single,2,35,0,1,management,good,1
+no-account,0,12,all-paid-duly,3059,over1000DM,seven-years,2,male-divorced,4,61,0,1,Unskilled,good,1
+less-200DM,0,30,critical,5234,less100DM,unemployed,4,Married,2,28,1,2,management,bad,0
+less-200DM,0,12,all-paid-duly,1295,less100DM,one-year,3,female-divorced,1,25,0,1,skilled,bad,0
+0DM,1,48,all-paid-duly,4308,less100DM,one-year,3,female-divorced,4,24,0,1,skilled,bad,0
+less-200DM,0,12,all-paid-duly,1567,less100DM,four-years,1,female-divorced,1,22,0,1,skilled,good,1
+0DM,1,24,critical,1199,less100DM,over-seven,4,Single,4,60,1,2,Unskilled,bad,0
+0DM,1,15,all-paid-duly,1403,less100DM,four-years,2,female-divorced,4,28,0,1,skilled,good,1
+0DM,1,24,all-paid-duly,1282,Between 100 and 500 DM,four-years,4,female-divorced,2,32,0,1,Unskilled,bad,0
+no-account,0,24,critical,2424,unknown,over-seven,4,Single,4,53,1,2,skilled,good,1
+0DM,1,30,all-paid-duly,8072,unknown,one-year,2,Single,3,25,1,3,skilled,good,1
+less-200DM,0,24,all-paid-duly,12579,less100DM,over-seven,4,female-divorced,2,44,0,1,management,bad,0
+no-account,0,24,all-paid-duly,3430,Between 500 and 1000 DM,over-seven,3,Single,2,31,0,1,skilled,good,1
+no-account,0,9,critical,2134,less100DM,four-years,4,Single,4,48,1,3,skilled,good,1
+0DM,1,6,all-paid-duly,2647,Between 500 and 1000 DM,four-years,2,Single,3,44,0,1,skilled,good,1
+0DM,1,10,critical,2241,less100DM,one-year,1,Single,3,48,1,2,Unskilled,good,1
+less-200DM,0,12,critical,1804,Between 100 and 500 DM,one-year,3,Single,4,44,0,1,skilled,good,1
+no-account,0,10,critical,2069,unknown,four-years,2,Married,1,26,1,2,skilled,good,1
+0DM,1,6,all-paid-duly,1374,less100DM,four-years,1,Single,2,36,1,1,Unskilled,good,1
+no-account,0,6,all-paid-duly,426,less100DM,over-seven,4,Married,4,39,0,1,Unskilled,good,1
+over-200DM,0,12,bank-paid-duly,409,over1000DM,four-years,3,female-divorced,3,42,1,2,skilled,good,1
+less-200DM,0,7,all-paid-duly,2415,less100DM,four-years,3,Single,2,34,0,1,skilled,good,1
+0DM,1,60,delay,6836,less100DM,over-seven,3,Single,4,63,1,2,skilled,bad,0
+less-200DM,0,18,all-paid-duly,1913,over1000DM,one-year,3,Married,3,36,1,1,skilled,good,1
+0DM,1,24,all-paid-duly,4020,less100DM,four-years,2,Single,2,27,1,1,skilled,good,1
+less-200DM,0,18,all-paid-duly,5866,Between 100 and 500 DM,four-years,2,Single,2,30,1,2,skilled,good,1
+no-account,0,12,critical,1264,unknown,over-seven,4,Single,4,57,0,1,Unskilled,good,1
+over-200DM,0,12,all-paid-duly,1474,less100DM,one-year,4,female-divorced,1,33,1,1,management,good,1
+less-200DM,0,45,critical,4746,less100DM,one-year,4,Single,2,25,1,2,Unskilled,bad,0
+no-account,0,48,critical,6110,less100DM,four-years,1,Single,3,31,1,1,skilled,good,1
+over-200DM,0,18,all-paid-duly,2100,less100DM,four-years,4,Single,2,37,1,1,skilled,bad,0
+over-200DM,0,10,all-paid-duly,1225,less100DM,four-years,2,Single,2,37,0,1,skilled,good,1
+less-200DM,0,9,all-paid-duly,458,less100DM,four-years,4,Single,3,24,0,1,skilled,good,1
+no-account,0,30,all-paid-duly,2333,Between 500 and 1000 DM,over-seven,4,Single,2,30,1,1,management,good,1
+less-200DM,0,12,all-paid-duly,1158,Between 500 and 1000 DM,four-years,3,male-divorced,1,26,0,1,skilled,good,1
+less-200DM,0,18,delay,6204,less100DM,four-years,2,Single,4,44,0,1,Unskilled,good,1
+0DM,1,30,critical,6187,Between 100 and 500 DM,seven-years,1,Married,4,24,1,2,skilled,good,1
+0DM,1,48,critical,6143,less100DM,over-seven,4,female-divorced,4,58,1,2,Unskilled,bad,0
+no-account,0,11,critical,1393,less100DM,one-year,4,female-divorced,4,35,1,2,management,good,1
+no-account,0,36,all-paid-duly,2299,Between 500 and 1000 DM,over-seven,4,Single,4,39,0,1,skilled,good,1
+0DM,1,6,all-paid-duly,1352,Between 500 and 1000 DM,unemployed,1,female-divorced,2,23,0,1,Unemployed,good,1
+no-account,0,11,critical,7228,less100DM,four-years,1,Single,4,39,1,2,Unskilled,good,1
+no-account,0,12,all-paid-duly,2073,Between 100 and 500 DM,four-years,4,female-divorced,2,28,0,1,skilled,good,1
+less-200DM,0,24,delay,2333,unknown,one-year,4,Single,2,29,1,1,Unskilled,good,1
+less-200DM,0,27,delay,5965,less100DM,over-seven,1,Single,2,30,1,2,management,good,1
+no-account,0,12,all-paid-duly,1262,less100DM,four-years,3,Single,2,25,0,1,skilled,good,1
+no-account,0,18,all-paid-duly,3378,unknown,four-years,2,Single,1,31,0,1,skilled,good,1
+less-200DM,0,36,delay,2225,less100DM,over-seven,4,Single,4,57,1,2,skilled,bad,0
+no-account,0,6,bank-paid-duly,783,unknown,four-years,1,Single,2,26,1,1,Unskilled,good,1
+less-200DM,0,12,all-paid-duly,6468,unknown,unemployed,2,Single,1,52,0,1,management,bad,0
+no-account,0,36,critical,9566,less100DM,four-years,2,female-divorced,2,31,1,2,skilled,good,1
+over-200DM,0,18,all-paid-duly,1961,less100DM,over-seven,3,female-divorced,2,23,0,1,management,good,1
+0DM,1,36,critical,6229,less100DM,one-year,4,female-divorced,4,23,1,2,Unskilled,bad,0
+less-200DM,0,9,all-paid-duly,1391,less100DM,four-years,2,Married,1,27,1,1,skilled,good,1
+less-200DM,0,15,critical,1537,unknown,over-seven,4,Single,4,50,1,2,skilled,good,1
+less-200DM,0,36,all-paid-duly,1953,less100DM,over-seven,4,Single,4,61,0,1,management,bad,0
+less-200DM,0,48,all-paid-duly,14421,less100DM,four-years,2,Single,2,25,0,1,skilled,bad,0
+no-account,0,24,all-paid-duly,3181,less100DM,one-year,4,female-divorced,4,26,0,1,skilled,good,1
+no-account,0,27,all-paid-duly,5190,unknown,over-seven,4,Single,4,48,1,4,skilled,good,1
+no-account,0,12,all-paid-duly,2171,less100DM,one-year,2,female-divorced,2,29,1,1,skilled,good,1
+less-200DM,0,12,all-paid-duly,1007,over1000DM,four-years,4,Married,1,22,0,1,skilled,good,1
+no-account,0,36,all-paid-duly,1819,less100DM,four-years,4,Single,4,37,1,1,skilled,bad,0
+no-account,0,36,all-paid-duly,2394,unknown,four-years,4,female-divorced,4,25,0,1,skilled,good,1
+no-account,0,36,all-paid-duly,8133,less100DM,four-years,1,female-divorced,2,30,1,1,skilled,good,1
+no-account,0,7,critical,730,unknown,over-seven,4,Single,2,46,1,2,Unskilled,good,1
+0DM,1,8,critical,1164,less100DM,over-seven,3,Single,4,51,1,2,management,good,1
+less-200DM,0,42,critical,5954,less100DM,seven-years,2,female-divorced,1,41,1,2,Unskilled,good,1
+0DM,1,36,all-paid-duly,1977,unknown,over-seven,4,Single,4,40,0,1,management,bad,0
+0DM,1,12,critical,1526,less100DM,over-seven,4,Single,4,66,1,2,management,good,1
+0DM,1,42,all-paid-duly,3965,less100DM,one-year,4,Single,3,34,0,1,skilled,bad,0
+less-200DM,0,11,delay,4771,less100DM,seven-years,2,Single,4,51,0,1,skilled,good,1
+no-account,0,54,all-paid-duly,9436,unknown,four-years,2,Single,2,39,0,1,Unskilled,good,1
+less-200DM,0,30,all-paid-duly,3832,less100DM,one-year,2,Married,1,22,0,1,skilled,good,1
+no-account,0,24,all-paid-duly,5943,unknown,one-year,1,female-divorced,1,44,1,2,skilled,bad,0
+no-account,0,15,all-paid-duly,1213,Between 500 and 1000 DM,over-seven,4,Single,3,47,1,1,skilled,good,1
+no-account,0,18,all-paid-duly,1568,Between 100 and 500 DM,four-years,3,female-divorced,4,24,0,1,Unskilled,good,1
+0DM,1,24,all-paid-duly,1755,less100DM,over-seven,4,female-divorced,4,58,0,1,Unskilled,good,1
+0DM,1,10,all-paid-duly,2315,less100DM,over-seven,3,Single,4,52,0,1,Unskilled,good,1
+no-account,0,12,critical,1412,less100DM,four-years,4,female-divorced,2,29,1,2,management,good,1
+less-200DM,0,18,critical,1295,less100DM,one-year,4,female-divorced,1,27,1,2,skilled,good,1
+less-200DM,0,36,all-paid-duly,12612,Between 100 and 500 DM,four-years,1,Single,4,47,0,1,skilled,bad,0
+0DM,1,18,all-paid-duly,2249,Between 100 and 500 DM,seven-years,4,Single,3,30,0,1,management,good,1
+0DM,1,12,all-paid-duly,1108,less100DM,seven-years,4,Single,3,28,1,2,skilled,bad,0
+no-account,0,12,critical,618,less100DM,over-seven,4,Single,4,56,0,1,skilled,good,1
+0DM,1,12,critical,1409,less100DM,over-seven,4,Single,3,54,0,1,skilled,good,1
+no-account,0,12,critical,797,unknown,over-seven,4,female-divorced,3,33,1,1,Unskilled,bad,0
+over-200DM,0,24,critical,3617,unknown,over-seven,4,Single,4,20,1,2,skilled,good,1
+less-200DM,0,12,all-paid-duly,1318,over1000DM,over-seven,4,Single,4,54,0,1,skilled,good,1
+less-200DM,0,54,all-paid-duly,15945,less100DM,one-year,3,Single,4,58,0,1,skilled,bad,0
+no-account,0,12,critical,2012,unknown,seven-years,4,female-divorced,2,61,0,1,skilled,good,1
+less-200DM,0,18,all-paid-duly,2622,Between 100 and 500 DM,four-years,4,Single,4,34,0,1,skilled,good,1
+less-200DM,0,36,critical,2337,less100DM,over-seven,4,Single,4,36,0,1,skilled,good,1
+less-200DM,0,20,delay,7057,unknown,seven-years,3,Single,4,36,1,2,management,good,1
+no-account,0,24,all-paid-duly,1469,Between 100 and 500 DM,over-seven,4,Married,4,41,0,1,Unskilled,good,1
+less-200DM,0,36,all-paid-duly,2323,less100DM,seven-years,4,Single,4,24,0,1,skilled,good,1
+no-account,0,6,delay,932,less100DM,four-years,3,female-divorced,2,24,0,1,skilled,good,1
+less-200DM,0,9,critical,1919,less100DM,seven-years,4,Single,3,35,0,1,skilled,good,1
+no-account,0,12,all-paid-duly,2445,unknown,one-year,2,Married,4,26,0,1,skilled,good,1
+less-200DM,0,24,critical,11938,less100DM,four-years,2,Single,3,39,1,2,management,bad,0
+no-account,0,18,bank-paid-duly,6458,less100DM,over-seven,2,Single,4,39,1,2,management,bad,0
+less-200DM,0,12,all-paid-duly,6078,less100DM,seven-years,2,Single,2,32,0,1,skilled,good,1
+0DM,1,24,all-paid-duly,7721,unknown,one-year,1,female-divorced,2,30,0,1,skilled,good,1
+less-200DM,0,14,all-paid-duly,1410,Between 500 and 1000 DM,over-seven,1,Married,2,35,0,1,skilled,good,1
+less-200DM,0,6,delay,1449,Between 100 and 500 DM,over-seven,1,male-divorced,2,31,1,2,skilled,good,1
+over-200DM,0,15,all-paid-duly,392,less100DM,one-year,4,female-divorced,4,23,0,1,skilled,good,1
+less-200DM,0,18,all-paid-duly,6260,less100DM,seven-years,3,Single,3,28,0,1,Unskilled,good,1
+no-account,0,36,critical,7855,less100DM,four-years,4,female-divorced,2,25,1,2,skilled,bad,0
+0DM,1,12,all-paid-duly,1680,Between 500 and 1000 DM,over-seven,3,Married,1,35,0,1,skilled,good,1
+no-account,0,48,critical,3578,unknown,over-seven,4,Single,1,47,0,1,skilled,good,1
+0DM,1,42,all-paid-duly,7174,unknown,seven-years,4,female-divorced,3,30,0,1,management,bad,0
+0DM,1,10,critical,2132,unknown,one-year,2,female-divorced,3,27,1,2,skilled,good,1
+0DM,1,33,critical,4281,Between 500 and 1000 DM,four-years,1,female-divorced,4,23,1,2,skilled,bad,0
+less-200DM,0,12,critical,2366,Between 500 and 1000 DM,seven-years,3,male-divorced,3,36,0,1,management,good,1
+0DM,1,21,all-paid-duly,1835,less100DM,four-years,3,female-divorced,2,25,1,2,skilled,bad,0
+no-account,0,24,critical,3868,less100DM,over-seven,4,female-divorced,2,41,1,2,management,good,1
+no-account,0,12,all-paid-duly,1768,less100DM,four-years,3,Single,2,24,0,1,Unskilled,good,1
+over-200DM,0,10,critical,781,less100DM,over-seven,4,Single,4,63,1,2,skilled,good,1
+less-200DM,0,18,all-paid-duly,1924,unknown,one-year,4,female-divorced,3,27,0,1,skilled,bad,0
+0DM,1,12,critical,2121,less100DM,four-years,4,Single,2,30,1,2,skilled,good,1
+0DM,1,12,all-paid-duly,701,less100DM,four-years,4,Married,2,40,0,1,Unskilled,good,1
+less-200DM,0,12,all-paid-duly,639,less100DM,four-years,4,Single,2,30,0,1,skilled,bad,0
+less-200DM,0,12,critical,1860,less100DM,unemployed,4,Single,2,34,1,2,management,good,1
+0DM,1,12,critical,3499,less100DM,four-years,3,female-divorced,2,29,1,2,skilled,bad,0
+less-200DM,0,48,all-paid-duly,8487,unknown,seven-years,1,female-divorced,2,24,0,1,skilled,good,1
+0DM,1,36,delay,6887,less100DM,four-years,4,Single,3,29,1,1,skilled,bad,0
+no-account,0,15,all-paid-duly,2708,less100DM,one-year,2,Single,3,27,1,2,Unskilled,good,1
+no-account,0,18,all-paid-duly,1984,less100DM,four-years,4,Single,4,47,1,2,skilled,good,1
+no-account,0,60,all-paid-duly,10144,Between 100 and 500 DM,seven-years,2,female-divorced,4,21,0,1,skilled,good,1
+no-account,0,12,critical,1240,unknown,over-seven,4,female-divorced,2,38,1,2,skilled,good,1
+no-account,0,27,delay,8613,over1000DM,four-years,2,Single,2,27,1,2,skilled,good,1
+less-200DM,0,12,all-paid-duly,766,Between 500 and 1000 DM,four-years,4,Single,3,66,0,1,Unskilled,bad,0
+less-200DM,0,15,critical,2728,unknown,seven-years,4,Single,2,35,1,3,skilled,good,1
+over-200DM,0,12,all-paid-duly,1881,less100DM,four-years,2,female-divorced,2,44,0,1,Unskilled,good,1
+over-200DM,0,6,all-paid-duly,709,over1000DM,one-year,2,Married,2,27,0,1,Unemployed,good,1
+less-200DM,0,36,all-paid-duly,4795,less100DM,one-year,4,female-divorced,1,30,0,1,management,good,1
+0DM,1,27,all-paid-duly,3416,less100DM,four-years,3,Single,2,27,0,1,management,good,1
+0DM,1,18,all-paid-duly,2462,less100DM,four-years,2,Single,2,22,0,1,skilled,bad,0
+no-account,0,21,critical,2288,less100DM,one-year,4,female-divorced,4,23,0,1,skilled,good,1
+less-200DM,0,48,bank-paid-duly,3566,Between 100 and 500 DM,seven-years,4,Single,2,30,0,1,skilled,good,1
+0DM,1,6,critical,860,less100DM,over-seven,1,female-divorced,4,39,1,2,skilled,good,1
+no-account,0,12,critical,682,Between 100 and 500 DM,seven-years,4,female-divorced,3,51,1,2,skilled,good,1
+0DM,1,36,critical,5371,less100DM,four-years,3,Single,2,28,1,2,skilled,good,1
+no-account,0,18,critical,1582,over1000DM,over-seven,4,Single,4,46,1,2,skilled,good,1
+no-account,0,6,all-paid-duly,1346,Between 100 and 500 DM,over-seven,2,Single,4,42,1,1,skilled,good,1
+no-account,0,10,all-paid-duly,1924,less100DM,four-years,1,Single,4,38,0,1,skilled,good,1
+over-200DM,0,36,all-paid-duly,5848,less100DM,four-years,4,Single,1,24,0,1,skilled,good,1
+less-200DM,0,24,critical,7758,over1000DM,over-seven,2,female-divorced,4,29,0,1,skilled,good,1
+less-200DM,0,24,delay,6967,Between 100 and 500 DM,seven-years,4,Single,4,36,0,1,management,good,1
+0DM,1,12,all-paid-duly,1282,less100DM,four-years,2,female-divorced,4,20,0,1,skilled,bad,0
+0DM,1,9,critical,1288,Between 100 and 500 DM,over-seven,3,Single,4,48,1,2,skilled,good,1
+0DM,1,12,bank-paid-duly,339,less100DM,over-seven,4,Married,1,45,1,1,Unskilled,good,1
+less-200DM,0,24,all-paid-duly,3512,Between 100 and 500 DM,seven-years,2,Single,3,38,1,2,skilled,good,1
+no-account,0,6,critical,1898,unknown,four-years,1,Single,2,34,1,2,Unskilled,good,1
+no-account,0,24,critical,2872,Between 100 and 500 DM,over-seven,3,Single,4,36,0,1,skilled,good,1
+no-account,0,18,critical,1055,less100DM,one-year,4,female-divorced,1,30,1,2,skilled,good,1
+no-account,0,15,all-paid-duly,1262,Between 500 and 1000 DM,seven-years,4,Single,3,36,1,2,skilled,good,1
+less-200DM,0,10,all-paid-duly,7308,less100DM,unemployed,2,Single,4,70,1,1,management,good,1
+no-account,0,36,all-paid-duly,909,Between 500 and 1000 DM,over-seven,4,Single,4,36,0,1,skilled,good,1
+no-account,0,6,all-paid-duly,2978,Between 500 and 1000 DM,four-years,1,Single,2,32,0,1,skilled,good,1
+0DM,1,18,all-paid-duly,1131,less100DM,unemployed,4,female-divorced,2,33,0,1,skilled,bad,0
+less-200DM,0,11,all-paid-duly,1577,over1000DM,one-year,4,female-divorced,1,20,0,1,skilled,good,1
+no-account,0,24,all-paid-duly,3972,less100DM,seven-years,2,female-divorced,4,25,0,1,skilled,good,1
+less-200DM,0,24,critical,1935,less100DM,over-seven,4,male-divorced,4,31,1,2,skilled,bad,0
+0DM,1,15,all-paid-duly,950,less100DM,over-seven,4,Single,3,33,1,2,skilled,bad,0
+no-account,0,12,all-paid-duly,763,less100DM,four-years,4,female-divorced,1,26,0,1,skilled,good,1
+less-200DM,0,24,delay,2064,less100DM,unemployed,3,female-divorced,2,34,0,1,management,bad,0
+less-200DM,0,8,all-paid-duly,1414,less100DM,four-years,4,Single,2,33,0,1,skilled,good,1
+0DM,1,21,delay,3414,less100DM,one-year,2,Single,1,26,1,2,skilled,bad,0
+no-account,0,30,bank-paid-duly,7485,unknown,unemployed,4,female-divorced,1,53,1,1,management,bad,0
+0DM,1,12,all-paid-duly,2577,less100DM,four-years,2,male-divorced,1,42,0,1,skilled,good,1
+0DM,1,6,critical,338,Between 500 and 1000 DM,over-seven,4,Single,4,52,1,2,skilled,good,1
+no-account,0,12,all-paid-duly,1963,less100DM,seven-years,4,Single,2,31,1,2,management,good,1
+0DM,1,21,critical,571,less100DM,over-seven,4,Single,4,65,1,2,skilled,good,1
+no-account,0,36,delay,9572,less100DM,one-year,1,male-divorced,1,28,1,2,skilled,bad,0
+less-200DM,0,36,delay,4455,less100DM,four-years,2,male-divorced,2,30,1,2,management,bad,0
+0DM,1,21,bank-paid-duly,1647,unknown,four-years,4,Single,2,40,1,2,Unskilled,bad,0
+no-account,0,24,critical,3777,over1000DM,four-years,4,Single,4,50,0,1,skilled,good,1
+less-200DM,0,18,critical,884,less100DM,over-seven,4,Single,4,36,1,1,skilled,bad,0
+no-account,0,15,critical,1360,less100DM,four-years,4,Single,2,31,1,2,skilled,good,1
+less-200DM,0,9,bank-paid-duly,5129,less100DM,over-seven,2,female-divorced,4,74,1,1,management,bad,0
+less-200DM,0,16,critical,1175,less100DM,unemployed,2,Single,3,68,1,3,Unemployed,good,1
+0DM,1,12,all-paid-duly,674,Between 100 and 500 DM,seven-years,4,Married,1,20,0,1,skilled,bad,0
+less-200DM,0,18,all-paid-duly,3244,less100DM,four-years,1,female-divorced,4,33,1,2,skilled,good,1
+no-account,0,24,all-paid-duly,4591,over1000DM,four-years,2,Single,3,54,1,3,management,bad,0
+less-200DM,0,48,all-paid-duly,3844,Between 100 and 500 DM,seven-years,4,Single,4,34,0,1,Unskilled,bad,0
+less-200DM,0,27,all-paid-duly,3915,less100DM,four-years,4,Single,2,36,0,1,skilled,bad,0
+no-account,0,6,all-paid-duly,2108,less100DM,seven-years,2,Married,2,29,0,1,skilled,good,1
+less-200DM,0,45,all-paid-duly,3031,Between 100 and 500 DM,four-years,4,Single,4,21,0,1,skilled,bad,0
+less-200DM,0,9,critical,1501,less100DM,over-seven,2,female-divorced,3,34,1,2,management,bad,0
+no-account,0,6,critical,1382,less100DM,four-years,1,female-divorced,1,28,1,2,skilled,good,1
+less-200DM,0,12,all-paid-duly,951,Between 100 and 500 DM,one-year,4,female-divorced,4,27,1,4,skilled,bad,0
+less-200DM,0,24,all-paid-duly,2760,unknown,over-seven,4,Single,4,36,1,1,skilled,good,1
+less-200DM,0,18,delay,4297,less100DM,over-seven,4,male-divorced,3,40,0,1,management,bad,0
+no-account,0,9,critical,936,Between 500 and 1000 DM,over-seven,4,Single,2,52,1,2,skilled,good,1
+0DM,1,12,all-paid-duly,1168,less100DM,four-years,4,Married,3,27,0,1,Unskilled,good,1
+no-account,0,27,delay,5117,less100DM,seven-years,3,Single,4,26,1,2,skilled,good,1
+0DM,1,12,all-paid-duly,902,less100DM,seven-years,4,Married,4,21,0,1,skilled,bad,0
+no-account,0,12,critical,1495,less100DM,over-seven,4,Single,1,38,1,2,Unskilled,good,1
+0DM,1,30,critical,10623,less100DM,over-seven,3,Single,4,38,1,3,management,good,1
+no-account,0,12,critical,1935,less100DM,over-seven,4,Single,4,43,1,3,skilled,good,1
+less-200DM,0,12,critical,1424,less100DM,seven-years,4,Single,3,26,0,1,skilled,good,1
+0DM,1,24,all-paid-duly,6568,less100DM,four-years,2,Married,2,21,1,1,Unskilled,good,1
+no-account,0,12,all-paid-duly,1413,over1000DM,seven-years,3,Single,2,55,0,1,skilled,good,1
+no-account,0,9,critical,3074,unknown,four-years,1,Single,2,33,1,2,skilled,good,1
+no-account,0,36,all-paid-duly,3835,unknown,over-seven,2,female-divorced,4,45,0,1,Unskilled,good,1
+0DM,1,27,all-paid-duly,5293,less100DM,unemployed,2,Single,4,50,1,2,skilled,bad,0
+over-200DM,0,30,delay,1908,less100DM,over-seven,4,Single,4,66,0,1,management,bad,0
+no-account,0,36,critical,3342,unknown,over-seven,4,Single,2,51,0,1,skilled,good,1
+less-200DM,0,6,critical,932,unknown,seven-years,1,female-divorced,3,39,1,2,Unskilled,good,1
+0DM,1,18,all-paid-duly,3104,less100DM,seven-years,3,Single,1,31,1,1,skilled,good,1
+over-200DM,0,36,all-paid-duly,3913,less100DM,four-years,2,Single,2,23,0,1,skilled,good,1
+0DM,1,24,all-paid-duly,3021,less100DM,four-years,2,male-divorced,2,24,0,1,Unskilled,good,1
+no-account,0,10,all-paid-duly,1364,less100DM,four-years,2,female-divorced,4,64,0,1,skilled,good,1
+less-200DM,0,12,all-paid-duly,625,less100DM,one-year,4,Married,1,26,1,1,Unskilled,good,1
+0DM,1,12,all-paid-duly,1200,unknown,four-years,4,female-divorced,4,23,1,1,skilled,good,1
+no-account,0,12,all-paid-duly,707,less100DM,four-years,4,Single,2,30,1,2,skilled,good,1
+no-account,0,24,delay,2978,unknown,four-years,4,Single,4,32,1,2,skilled,good,1
+no-account,0,15,all-paid-duly,4657,less100DM,four-years,3,Single,2,30,0,1,skilled,good,1
+no-account,0,36,all-paid-duly,2613,less100DM,four-years,4,Single,2,27,1,2,skilled,good,1
+less-200DM,0,48,all-paid-duly,10961,over1000DM,seven-years,1,Single,2,27,1,2,skilled,bad,0
+0DM,1,12,all-paid-duly,7865,less100DM,over-seven,4,Single,4,53,0,1,management,bad,0
+no-account,0,9,all-paid-duly,1478,less100DM,seven-years,4,Single,2,22,0,1,skilled,bad,0
+0DM,1,24,all-paid-duly,3149,less100DM,one-year,4,Single,1,22,1,1,skilled,good,1
+over-200DM,0,36,all-paid-duly,4210,less100DM,four-years,4,Single,2,26,0,1,skilled,bad,0
+no-account,0,9,all-paid-duly,2507,Between 500 and 1000 DM,over-seven,2,Single,4,51,0,1,Unskilled,good,1
+no-account,0,12,all-paid-duly,2141,Between 100 and 500 DM,seven-years,3,Single,1,35,0,1,skilled,good,1
+less-200DM,0,18,all-paid-duly,866,less100DM,four-years,4,Married,2,25,0,1,Unskilled,good,1
+no-account,0,4,critical,1544,less100DM,seven-years,2,Single,1,42,1,3,Unskilled,good,1
+0DM,1,24,all-paid-duly,1823,less100DM,unemployed,4,Single,2,30,1,1,management,bad,0
+less-200DM,0,6,all-paid-duly,14555,unknown,unemployed,1,Single,2,23,0,1,Unemployed,bad,0
+less-200DM,0,21,all-paid-duly,2767,Between 100 and 500 DM,over-seven,4,male-divorced,2,61,1,2,Unskilled,bad,0
+no-account,0,12,critical,1291,less100DM,four-years,4,female-divorced,2,35,1,2,skilled,good,1
+0DM,1,30,all-paid-duly,2522,less100DM,over-seven,1,Single,3,39,0,1,skilled,good,1
+0DM,1,24,all-paid-duly,915,unknown,over-seven,4,female-divorced,2,29,1,1,skilled,bad,0
+no-account,0,6,all-paid-duly,1595,less100DM,seven-years,3,Single,2,51,0,1,skilled,good,1
+0DM,1,48,all-paid-duly,4605,less100DM,over-seven,3,Single,4,24,1,2,skilled,bad,0
+no-account,0,12,critical,1185,less100DM,four-years,3,female-divorced,2,27,1,2,skilled,good,1
+no-account,0,12,bank-paid-duly,3447,Between 500 and 1000 DM,four-years,4,female-divorced,3,35,0,1,Unskilled,good,1
+no-account,0,24,all-paid-duly,1258,less100DM,seven-years,4,Single,1,25,0,1,skilled,good,1
+no-account,0,12,critical,717,less100DM,over-seven,4,Single,4,52,1,3,skilled,good,1
+no-account,0,6,all-paid-duly,1204,Between 100 and 500 DM,four-years,4,Single,1,35,1,1,skilled,good,1
+over-200DM,0,24,all-paid-duly,1925,less100DM,four-years,2,Single,2,26,0,1,skilled,good,1
+no-account,0,18,all-paid-duly,433,less100DM,unemployed,3,female-divorced,4,22,0,1,skilled,bad,0
+0DM,1,6,critical,666,over1000DM,seven-years,3,female-divorced,4,39,1,2,Unskilled,good,1
+over-200DM,0,12,all-paid-duly,2251,less100DM,four-years,1,female-divorced,2,46,0,1,Unskilled,good,1
+less-200DM,0,30,all-paid-duly,2150,less100DM,four-years,4,female-divorced,2,24,1,1,skilled,bad,0
+no-account,0,24,delay,4151,Between 100 and 500 DM,four-years,2,Single,3,35,1,2,skilled,good,1
+less-200DM,0,9,all-paid-duly,2030,unknown,seven-years,2,Single,1,24,0,1,skilled,good,1
+less-200DM,0,60,delay,7418,unknown,four-years,1,Single,1,27,0,1,Unskilled,good,1
+no-account,0,24,critical,2684,less100DM,four-years,4,Single,2,35,1,2,Unskilled,good,1
+0DM,1,12,bank-paid-duly,2149,less100DM,four-years,4,male-divorced,1,29,0,1,skilled,bad,0
+no-account,0,15,all-paid-duly,3812,Between 100 and 500 DM,one-year,1,female-divorced,4,23,0,1,skilled,good,1
+no-account,0,11,critical,1154,Between 100 and 500 DM,unemployed,4,female-divorced,4,57,1,3,Unskilled,good,1
+0DM,1,12,all-paid-duly,1657,less100DM,four-years,2,Single,2,27,0,1,skilled,good,1
+0DM,1,24,all-paid-duly,1603,less100DM,over-seven,4,female-divorced,4,55,0,1,skilled,good,1
+0DM,1,18,critical,5302,less100DM,over-seven,2,Single,4,36,1,3,management,good,1
+no-account,0,12,critical,2748,less100DM,over-seven,2,female-divorced,4,57,1,3,Unskilled,good,1
+no-account,0,10,critical,1231,less100DM,over-seven,3,Single,4,32,1,2,Unskilled,good,1
+less-200DM,0,15,all-paid-duly,802,less100DM,over-seven,4,Single,3,37,0,1,skilled,bad,0
+no-account,0,36,critical,6304,unknown,over-seven,4,Single,4,36,1,2,skilled,good,1
+no-account,0,24,all-paid-duly,1533,less100DM,one-year,4,female-divorced,3,38,1,1,skilled,good,1
+0DM,1,14,all-paid-duly,8978,less100DM,over-seven,1,male-divorced,4,45,0,1,management,bad,0
+no-account,0,24,all-paid-duly,999,unknown,over-seven,4,Single,2,25,1,2,skilled,good,1
+no-account,0,18,all-paid-duly,2662,unknown,seven-years,4,Single,3,32,0,1,skilled,good,1
+no-account,0,12,critical,1402,Between 500 and 1000 DM,seven-years,3,female-divorced,4,37,0,1,skilled,good,1
+less-200DM,0,48,bank-paid-duly,12169,unknown,unemployed,4,Single,4,36,0,1,management,good,1
+less-200DM,0,48,all-paid-duly,3060,less100DM,seven-years,4,Single,4,28,1,2,skilled,bad,0
+0DM,1,30,all-paid-duly,11998,less100DM,one-year,1,male-divorced,1,34,0,1,Unskilled,bad,0
+no-account,0,9,all-paid-duly,2697,less100DM,four-years,1,Single,2,32,0,1,skilled,good,1
+no-account,0,18,critical,2404,less100DM,four-years,2,female-divorced,2,26,1,2,skilled,good,1
+0DM,1,12,all-paid-duly,1262,unknown,over-seven,2,male-divorced,4,49,0,1,Unskilled,good,1
+no-account,0,6,all-paid-duly,4611,less100DM,one-year,1,female-divorced,4,32,0,1,skilled,bad,0
+no-account,0,24,all-paid-duly,1901,Between 100 and 500 DM,four-years,4,Single,4,29,0,1,management,good,1
+no-account,0,15,critical,3368,over1000DM,over-seven,3,Single,4,23,1,2,skilled,good,1
+no-account,0,12,all-paid-duly,1574,less100DM,four-years,4,Single,2,50,0,1,skilled,good,1
+over-200DM,0,18,bank-paid-duly,1445,unknown,seven-years,4,Single,4,49,1,1,Unskilled,good,1
+no-account,0,15,critical,1520,unknown,over-seven,4,Single,4,63,0,1,skilled,good,1
+less-200DM,0,24,critical,3878,Between 100 and 500 DM,one-year,4,male-divorced,2,37,0,1,skilled,good,1
+0DM,1,47,all-paid-duly,10722,less100DM,one-year,1,female-divorced,1,35,0,1,Unskilled,good,1
+0DM,1,48,all-paid-duly,4788,less100DM,seven-years,4,Single,3,26,0,1,skilled,good,1
+less-200DM,0,48,delay,7582,Between 100 and 500 DM,unemployed,2,Single,4,31,0,1,management,good,1
+less-200DM,0,12,all-paid-duly,1092,less100DM,four-years,4,female-divorced,4,49,1,2,skilled,good,1
+0DM,1,24,delay,1024,less100DM,one-year,4,Married,4,48,1,1,skilled,bad,0
+no-account,0,12,all-paid-duly,1076,less100DM,four-years,2,Married,2,26,0,1,skilled,good,1
+less-200DM,0,36,all-paid-duly,9398,less100DM,one-year,1,Married,4,28,0,1,management,bad,0
+0DM,1,24,critical,6419,less100DM,over-seven,2,female-divorced,4,44,1,2,management,good,1
+over-200DM,0,42,critical,4796,less100DM,over-seven,4,Single,4,56,0,1,skilled,good,1
+no-account,0,48,critical,7629,unknown,over-seven,4,male-divorced,2,46,1,2,management,good,1
+less-200DM,0,48,all-paid-duly,9960,less100DM,one-year,1,female-divorced,2,26,0,1,skilled,bad,0
+no-account,0,12,all-paid-duly,4675,unknown,one-year,1,female-divorced,4,20,0,1,skilled,good,1
+no-account,0,10,all-paid-duly,1287,unknown,over-seven,4,Single,2,45,0,1,Unskilled,good,1
+no-account,0,18,all-paid-duly,2515,less100DM,four-years,3,Single,4,43,0,1,skilled,good,1
+less-200DM,0,21,critical,2745,over1000DM,seven-years,3,Single,2,32,1,2,skilled,good,1
+no-account,0,6,all-paid-duly,672,less100DM,unemployed,1,female-divorced,4,54,0,1,Unemployed,good,1
+less-200DM,0,36,all-paid-duly,3804,less100DM,four-years,4,female-divorced,1,42,0,1,skilled,bad,0
+over-200DM,0,24,critical,1344,unknown,seven-years,4,Single,2,37,1,2,Unskilled,bad,0
+0DM,1,10,critical,1038,less100DM,seven-years,4,Single,3,49,1,2,skilled,good,1
+no-account,0,48,critical,10127,Between 500 and 1000 DM,four-years,2,Single,2,44,1,1,skilled,bad,0
+no-account,0,6,all-paid-duly,1543,over1000DM,four-years,4,male-divorced,2,33,0,1,skilled,good,1
+no-account,0,30,all-paid-duly,4811,unknown,seven-years,2,female-divorced,4,24,1,1,Unskilled,good,1
+0DM,1,12,all-paid-duly,727,Between 100 and 500 DM,one-year,4,Married,3,33,0,1,Unskilled,bad,0
+less-200DM,0,8,all-paid-duly,1237,less100DM,four-years,3,female-divorced,4,24,0,1,skilled,bad,0
+less-200DM,0,9,all-paid-duly,276,less100DM,four-years,4,Married,4,22,0,1,Unskilled,good,1
+less-200DM,0,48,all-paid-duly,5381,unknown,unemployed,3,Single,4,40,1,1,Unemployed,good,1
+no-account,0,24,all-paid-duly,5511,Between 100 and 500 DM,four-years,4,Single,1,25,1,1,skilled,good,1
+over-200DM,0,24,all-paid-duly,3749,less100DM,one-year,2,female-divorced,4,26,0,1,skilled,good,1
+less-200DM,0,12,all-paid-duly,685,less100DM,seven-years,2,Married,3,25,1,1,Unskilled,bad,0
+over-200DM,0,4,all-paid-duly,1494,unknown,one-year,1,Single,2,29,0,1,Unskilled,good,1
+0DM,1,36,bank-paid-duly,2746,less100DM,over-seven,4,Single,4,31,1,1,skilled,bad,0
+0DM,1,12,all-paid-duly,708,less100DM,four-years,2,Single,3,38,0,1,Unskilled,good,1
+less-200DM,0,24,all-paid-duly,4351,unknown,four-years,1,female-divorced,4,48,0,1,Unskilled,good,1
+no-account,0,12,critical,701,less100DM,four-years,4,Single,2,32,1,2,skilled,good,1
+0DM,1,15,delay,3643,less100DM,over-seven,1,female-divorced,4,27,1,2,Unskilled,good,1
+less-200DM,0,30,critical,4249,less100DM,unemployed,4,Married,2,28,1,2,management,bad,0
+0DM,1,24,all-paid-duly,1938,less100DM,one-year,4,male-divorced,3,32,0,1,skilled,bad,0
+0DM,1,24,all-paid-duly,2910,less100DM,seven-years,2,Single,1,34,0,1,management,good,1
+0DM,1,18,all-paid-duly,2659,over1000DM,four-years,4,Single,2,28,0,1,skilled,good,1
+no-account,0,18,critical,1028,less100DM,four-years,4,female-divorced,3,36,1,2,skilled,good,1
+0DM,1,8,critical,3398,less100DM,seven-years,1,Single,4,39,1,2,Unskilled,good,1
+no-account,0,12,critical,5801,unknown,over-seven,2,Single,4,49,0,1,skilled,good,1
+no-account,0,24,all-paid-duly,1525,over1000DM,seven-years,4,female-divorced,3,34,0,1,skilled,good,1
+over-200DM,0,36,all-paid-duly,4473,less100DM,over-seven,4,Single,2,31,0,1,skilled,good,1
+less-200DM,0,6,all-paid-duly,1068,less100DM,over-seven,4,Single,4,28,0,1,skilled,good,1
+0DM,1,24,critical,6615,less100DM,unemployed,2,Single,4,75,1,2,management,good,1
+no-account,0,18,critical,1864,Between 100 and 500 DM,four-years,4,female-divorced,2,30,1,2,skilled,bad,0
+less-200DM,0,60,all-paid-duly,7408,Between 100 and 500 DM,one-year,4,female-divorced,2,24,0,1,management,bad,0
+no-account,0,48,critical,11590,Between 100 and 500 DM,four-years,2,female-divorced,4,24,1,2,Unskilled,bad,0
+0DM,1,24,all-paid-duly,4110,less100DM,over-seven,3,Single,4,23,1,2,skilled,bad,0
+0DM,1,6,critical,3384,less100DM,four-years,1,male-divorced,4,44,0,1,management,bad,0
+less-200DM,0,13,all-paid-duly,2101,less100DM,one-year,2,female-divorced,4,23,0,1,Unskilled,good,1
+0DM,1,15,all-paid-duly,1275,unknown,four-years,4,female-divorced,2,24,0,1,skilled,bad,0
+0DM,1,24,all-paid-duly,4169,less100DM,four-years,4,Single,4,28,0,1,skilled,good,1
+less-200DM,0,10,all-paid-duly,1521,less100DM,four-years,4,male-divorced,2,31,0,1,Unskilled,good,1
+less-200DM,0,24,critical,5743,less100DM,one-year,2,female-divorced,4,24,1,2,skilled,good,1
+0DM,1,21,all-paid-duly,3599,less100DM,seven-years,1,female-divorced,4,26,0,1,Unskilled,good,1
+less-200DM,0,18,all-paid-duly,3213,Between 500 and 1000 DM,one-year,1,Married,3,25,0,1,skilled,good,1
+less-200DM,0,18,all-paid-duly,4439,less100DM,over-seven,1,Single,1,33,1,1,management,good,1
+over-200DM,0,10,all-paid-duly,3949,less100DM,one-year,1,Single,1,37,0,1,Unskilled,good,1
+no-account,0,15,critical,1459,less100DM,four-years,4,female-divorced,2,43,0,1,Unskilled,good,1
+less-200DM,0,13,critical,882,less100DM,one-year,4,Single,4,23,1,2,skilled,good,1
+less-200DM,0,24,all-paid-duly,3758,Between 500 and 1000 DM,unemployed,1,female-divorced,4,23,0,1,Unemployed,good,1
+no-account,0,6,delay,1743,Between 100 and 500 DM,four-years,1,Single,2,34,1,2,Unskilled,good,1
+less-200DM,0,9,critical,1136,over1000DM,over-seven,4,Single,3,32,1,2,skilled,bad,0
+no-account,0,9,all-paid-duly,1236,less100DM,one-year,1,female-divorced,4,23,0,1,skilled,good,1
+less-200DM,0,9,all-paid-duly,959,less100DM,four-years,1,female-divorced,2,29,0,1,skilled,bad,0
+no-account,0,18,critical,3229,unknown,unemployed,2,Single,4,38,0,1,management,good,1
+0DM,1,12,all-paid-duly,6199,less100DM,four-years,4,Single,2,28,1,2,skilled,bad,0
+no-account,0,10,all-paid-duly,727,Between 500 and 1000 DM,over-seven,4,Single,4,46,0,1,skilled,good,1
+less-200DM,0,24,all-paid-duly,1246,less100DM,one-year,4,Single,2,23,1,1,Unskilled,bad,0
+no-account,0,12,critical,2331,unknown,over-seven,1,Single,4,49,0,1,skilled,good,1
+no-account,0,36,delay,4463,less100DM,four-years,4,Single,2,26,1,2,management,bad,0
+no-account,0,12,all-paid-duly,776,less100DM,four-years,4,Married,2,28,0,1,skilled,good,1
+0DM,1,30,all-paid-duly,2406,less100DM,seven-years,4,female-divorced,4,23,0,1,skilled,bad,0
+less-200DM,0,18,all-paid-duly,1239,unknown,four-years,4,Single,4,61,0,1,skilled,good,1
+over-200DM,0,12,all-paid-duly,3399,unknown,over-seven,2,Single,3,37,0,1,management,good,1
+over-200DM,0,12,delay,2247,less100DM,four-years,2,female-divorced,2,36,1,2,skilled,good,1
+no-account,0,6,all-paid-duly,1766,less100DM,four-years,1,Married,2,21,0,1,skilled,good,1
+0DM,1,18,all-paid-duly,2473,less100DM,unemployed,4,Single,1,25,0,1,Unemployed,bad,0
+no-account,0,12,all-paid-duly,1542,less100DM,seven-years,2,Single,4,36,0,1,skilled,good,1
+no-account,0,18,critical,3850,less100DM,seven-years,3,Single,1,27,1,2,skilled,good,1
+0DM,1,18,all-paid-duly,3650,less100DM,one-year,1,female-divorced,4,22,0,1,skilled,good,1
+0DM,1,36,all-paid-duly,3446,less100DM,over-seven,4,Single,2,42,0,1,skilled,bad,0
+less-200DM,0,18,all-paid-duly,3001,less100DM,seven-years,2,female-divorced,4,40,0,1,skilled,good,1
+no-account,0,36,all-paid-duly,3079,unknown,four-years,4,Single,4,36,0,1,skilled,good,1
+no-account,0,18,critical,6070,less100DM,over-seven,3,Single,4,33,1,2,skilled,good,1
+no-account,0,10,critical,2146,less100DM,one-year,1,female-divorced,3,23,1,2,skilled,good,1
+no-account,0,60,critical,13756,unknown,over-seven,2,Single,4,63,1,1,management,good,1
+less-200DM,0,60,bank-paid-duly,14782,Between 100 and 500 DM,over-seven,3,female-divorced,4,60,1,2,management,bad,0
+0DM,1,48,bank-paid-duly,7685,less100DM,seven-years,2,female-divorced,4,37,0,1,skilled,bad,0
+no-account,0,18,delay,2320,less100DM,unemployed,2,Married,3,34,1,2,skilled,good,1
+no-account,0,7,delay,846,unknown,over-seven,3,Single,4,36,0,1,skilled,good,1
+less-200DM,0,36,all-paid-duly,14318,less100DM,over-seven,4,Single,2,57,0,1,management,bad,0
+no-account,0,6,critical,362,Between 100 and 500 DM,four-years,4,female-divorced,4,52,1,2,Unskilled,good,1
+0DM,1,20,all-paid-duly,2212,unknown,seven-years,4,Single,4,39,0,1,skilled,good,1
+less-200DM,0,18,all-paid-duly,12976,less100DM,unemployed,3,female-divorced,4,38,0,1,management,bad,0
+no-account,0,22,all-paid-duly,1283,unknown,seven-years,4,female-divorced,4,25,0,1,skilled,good,1
+over-200DM,0,12,all-paid-duly,1330,less100DM,one-year,4,Single,1,26,0,1,skilled,good,1
+no-account,0,30,delay,4272,Between 100 and 500 DM,four-years,2,Single,2,26,1,2,Unskilled,good,1
+no-account,0,18,critical,2238,less100DM,four-years,2,female-divorced,1,25,1,2,skilled,good,1
+no-account,0,18,all-paid-duly,1126,unknown,one-year,4,female-divorced,2,21,0,1,skilled,good,1
+less-200DM,0,18,critical,7374,less100DM,unemployed,4,Single,4,40,1,2,management,good,1
+less-200DM,0,15,critical,2326,Between 500 and 1000 DM,four-years,2,Single,4,27,1,1,skilled,good,1
+no-account,0,9,all-paid-duly,1449,less100DM,seven-years,3,female-divorced,2,27,1,2,skilled,good,1
+no-account,0,18,all-paid-duly,1820,less100DM,four-years,2,Married,2,30,0,1,management,good,1
+less-200DM,0,12,all-paid-duly,983,over1000DM,one-year,1,female-divorced,4,19,0,1,Unskilled,good,1
+0DM,1,36,all-paid-duly,3249,less100DM,seven-years,2,Single,4,39,1,1,management,good,1
+0DM,1,6,critical,1957,less100DM,seven-years,1,female-divorced,4,31,0,1,skilled,good,1
+no-account,0,9,critical,2406,less100DM,unemployed,2,Single,3,31,0,1,management,good,1
+less-200DM,0,39,delay,11760,Between 100 and 500 DM,seven-years,2,Single,3,32,0,1,skilled,good,1
+0DM,1,12,all-paid-duly,2578,less100DM,unemployed,3,female-divorced,4,55,0,1,management,good,1
+0DM,1,36,critical,2348,less100DM,four-years,3,Married,2,46,1,2,skilled,good,1
+less-200DM,0,12,all-paid-duly,1223,less100DM,over-seven,1,male-divorced,1,46,1,2,skilled,bad,0
+no-account,0,24,critical,1516,over1000DM,four-years,4,female-divorced,1,43,1,2,Unskilled,good,1
+no-account,0,18,all-paid-duly,1473,less100DM,one-year,3,Married,4,39,0,1,skilled,good,1
+less-200DM,0,18,critical,1887,unknown,four-years,4,Married,4,28,1,2,skilled,good,1
+no-account,0,24,delay,8648,less100DM,one-year,2,Single,2,27,1,2,skilled,bad,0
+no-account,0,14,delay,802,less100DM,four-years,4,Single,2,27,1,2,Unskilled,good,1
+less-200DM,0,18,delay,2899,unknown,over-seven,4,Single,4,43,0,1,skilled,good,1
+less-200DM,0,24,all-paid-duly,2039,less100DM,one-year,1,Married,1,22,0,1,skilled,bad,0
+no-account,0,24,critical,2197,unknown,seven-years,4,Single,4,43,1,2,skilled,good,1
+0DM,1,15,all-paid-duly,1053,less100DM,one-year,4,Married,2,27,0,1,skilled,good,1
+no-account,0,24,all-paid-duly,3235,Between 500 and 1000 DM,over-seven,3,male-divorced,2,26,0,1,management,good,1
+over-200DM,0,12,critical,939,Between 500 and 1000 DM,seven-years,4,Married,2,28,1,3,skilled,bad,0
+less-200DM,0,24,all-paid-duly,1967,less100DM,over-seven,4,female-divorced,4,20,0,1,skilled,good,1
+no-account,0,33,critical,7253,less100DM,seven-years,3,Single,2,35,1,2,management,good,1
+no-account,0,12,critical,2292,less100DM,unemployed,4,Single,2,42,1,2,management,bad,0
+no-account,0,10,all-paid-duly,1597,Between 500 and 1000 DM,four-years,3,Single,2,40,0,1,Unskilled,good,1
+0DM,1,24,all-paid-duly,1381,unknown,four-years,4,female-divorced,2,35,0,1,skilled,bad,0
+no-account,0,36,critical,5842,less100DM,over-seven,2,Single,2,35,1,2,skilled,good,1
+0DM,1,12,all-paid-duly,2579,less100DM,one-year,4,Single,1,33,0,1,Unskilled,bad,0
+0DM,1,18,delay,8471,unknown,four-years,1,female-divorced,2,23,1,2,skilled,good,1
+no-account,0,21,all-paid-duly,2782,Between 500 and 1000 DM,seven-years,1,female-divorced,2,31,1,1,management,good,1
+less-200DM,0,18,all-paid-duly,1042,unknown,four-years,4,female-divorced,2,33,0,1,skilled,bad,0
+no-account,0,15,all-paid-duly,3186,over1000DM,seven-years,2,female-divorced,3,20,0,1,skilled,good,1
+less-200DM,0,12,all-paid-duly,2028,unknown,four-years,4,Single,2,30,0,1,skilled,good,1
+less-200DM,0,12,critical,958,less100DM,seven-years,2,Single,3,47,1,2,Unskilled,good,1
+no-account,0,21,delay,1591,Between 100 and 500 DM,seven-years,4,Single,3,34,1,2,management,good,1
+less-200DM,0,12,all-paid-duly,2762,unknown,over-seven,1,female-divorced,2,25,1,1,skilled,bad,0
+less-200DM,0,18,all-paid-duly,2779,less100DM,four-years,1,Married,3,21,0,1,skilled,good,1
+no-account,0,28,critical,2743,less100DM,over-seven,4,Single,2,29,1,2,skilled,good,1
+no-account,0,18,critical,1149,over1000DM,four-years,4,Single,3,46,1,2,skilled,good,1
+no-account,0,9,all-paid-duly,1313,less100DM,over-seven,1,Single,4,20,0,1,skilled,good,1
+0DM,1,18,critical,1190,less100DM,unemployed,2,female-divorced,4,55,1,3,Unemployed,bad,0
+no-account,0,5,all-paid-duly,3448,less100DM,seven-years,1,Single,4,74,0,1,Unskilled,good,1
+less-200DM,0,24,all-paid-duly,11328,less100DM,four-years,2,Single,3,29,1,2,management,bad,0
+0DM,1,6,critical,1872,less100DM,unemployed,4,Single,4,36,1,3,management,good,1
+no-account,0,24,critical,2058,less100DM,four-years,4,male-divorced,2,33,1,2,skilled,good,1
+0DM,1,9,all-paid-duly,2136,less100DM,four-years,3,Single,2,25,0,1,skilled,good,1
+less-200DM,0,12,all-paid-duly,1484,unknown,four-years,2,Married,1,25,0,1,skilled,bad,0
+no-account,0,6,all-paid-duly,660,Between 500 and 1000 DM,seven-years,2,Married,4,23,0,1,Unskilled,good,1
+no-account,0,24,critical,1287,over1000DM,over-seven,4,female-divorced,4,37,1,2,skilled,good,1
+0DM,1,42,critical,3394,less100DM,unemployed,4,Single,4,65,1,2,Unemployed,good,1
+over-200DM,0,12,bank-paid-duly,609,less100DM,one-year,4,female-divorced,1,26,0,1,Unemployed,bad,0
+no-account,0,12,all-paid-duly,1884,less100DM,over-seven,4,Single,4,39,0,1,management,good,1
+0DM,1,12,all-paid-duly,1620,less100DM,four-years,2,female-divorced,3,30,0,1,skilled,good,1
+less-200DM,0,20,delay,2629,less100DM,four-years,2,Single,3,29,1,2,skilled,good,1
+no-account,0,12,all-paid-duly,719,less100DM,over-seven,4,Single,4,41,1,1,Unskilled,bad,0
+less-200DM,0,48,critical,5096,less100DM,four-years,2,female-divorced,3,30,0,1,management,bad,0
+no-account,0,9,critical,1244,unknown,over-seven,4,female-divorced,4,41,1,2,Unskilled,good,1
+0DM,1,36,all-paid-duly,1842,less100DM,one-year,4,female-divorced,4,34,0,1,skilled,bad,0
+less-200DM,0,7,all-paid-duly,2576,less100DM,four-years,2,Single,2,35,0,1,skilled,good,1
+over-200DM,0,12,all-paid-duly,1424,unknown,over-seven,3,female-divorced,4,55,0,1,management,good,1
+less-200DM,0,15,delay,1512,over1000DM,four-years,3,Married,3,61,1,2,skilled,bad,0
+no-account,0,36,critical,11054,unknown,four-years,4,Single,2,30,0,1,management,good,1
+no-account,0,6,all-paid-duly,518,less100DM,four-years,3,female-divorced,1,29,0,1,skilled,good,1
+no-account,0,12,all-paid-duly,2759,less100DM,over-seven,2,Single,4,34,1,2,skilled,good,1
+no-account,0,24,all-paid-duly,2670,less100DM,over-seven,4,Single,4,35,0,1,management,good,1
+0DM,1,24,all-paid-duly,4817,less100DM,seven-years,2,Single,3,31,0,1,skilled,bad,0
+no-account,0,24,all-paid-duly,2679,less100DM,one-year,4,female-divorced,1,29,0,1,management,good,1
+0DM,1,11,critical,3905,less100DM,four-years,2,Single,2,36,1,2,skilled,good,1
+0DM,1,12,all-paid-duly,3386,less100DM,over-seven,3,Single,4,35,0,1,skilled,bad,0
+0DM,1,6,all-paid-duly,343,less100DM,one-year,4,female-divorced,1,27,0,1,skilled,good,1
+no-account,0,18,all-paid-duly,4594,less100DM,one-year,3,Single,2,32,0,1,skilled,good,1
+0DM,1,36,all-paid-duly,3620,less100DM,four-years,1,Single,2,37,0,1,skilled,good,1
+0DM,1,15,all-paid-duly,1721,less100DM,one-year,2,Single,3,36,0,1,skilled,good,1
+less-200DM,0,12,all-paid-duly,3017,less100DM,one-year,3,female-divorced,1,34,0,1,management,good,1
+less-200DM,0,12,all-paid-duly,754,unknown,over-seven,4,Single,4,38,1,2,skilled,good,1
+no-account,0,18,all-paid-duly,1950,less100DM,seven-years,4,Single,1,34,1,2,skilled,good,1
+0DM,1,24,all-paid-duly,2924,less100DM,four-years,3,Single,4,63,1,1,skilled,good,1
+0DM,1,24,delay,1659,less100DM,one-year,4,female-divorced,2,29,0,1,Unskilled,bad,0
+no-account,0,48,delay,7238,unknown,over-seven,3,Single,3,32,1,2,skilled,good,1
+no-account,0,33,delay,2764,less100DM,four-years,2,female-divorced,2,26,1,2,skilled,good,1
+no-account,0,24,delay,4679,less100DM,seven-years,3,Single,3,35,1,2,Unskilled,good,1
+less-200DM,0,24,all-paid-duly,3092,Between 100 and 500 DM,one-year,3,Married,2,22,0,1,skilled,bad,0
+0DM,1,6,all-paid-duly,448,less100DM,one-year,4,female-divorced,4,23,0,1,skilled,bad,0
+0DM,1,9,all-paid-duly,654,less100DM,four-years,4,Single,3,28,0,1,Unskilled,bad,0
+no-account,0,6,all-paid-duly,1238,unknown,unemployed,4,Single,4,36,0,1,management,good,1
+less-200DM,0,18,critical,1245,less100DM,four-years,4,Married,2,33,0,1,skilled,bad,0
+0DM,1,18,all-paid-duly,3114,less100DM,one-year,1,female-divorced,4,26,0,1,skilled,bad,0
+no-account,0,39,all-paid-duly,2569,Between 500 and 1000 DM,four-years,4,Single,4,24,0,1,skilled,good,1
+over-200DM,0,24,all-paid-duly,5152,less100DM,seven-years,4,Single,2,25,1,1,skilled,good,1
+less-200DM,0,12,all-paid-duly,1037,Between 100 and 500 DM,seven-years,3,Single,4,39,0,1,Unskilled,good,1
+0DM,1,15,critical,1478,less100DM,over-seven,4,Single,4,44,1,2,skilled,good,1
+less-200DM,0,12,critical,3573,less100DM,four-years,1,female-divorced,1,23,0,1,Unskilled,good,1
+less-200DM,0,24,all-paid-duly,1201,less100DM,one-year,4,Single,1,26,0,1,skilled,good,1
+0DM,1,30,all-paid-duly,3622,over1000DM,over-seven,4,female-divorced,4,57,1,2,skilled,good,1
+no-account,0,15,delay,960,over1000DM,seven-years,3,female-divorced,2,30,1,2,skilled,good,1
+no-account,0,12,critical,1163,Between 500 and 1000 DM,four-years,4,Single,4,44,0,1,skilled,good,1
+less-200DM,0,6,delay,1209,less100DM,unemployed,4,Single,4,47,0,1,management,bad,0
+no-account,0,12,all-paid-duly,3077,less100DM,four-years,2,Single,4,52,0,1,skilled,good,1
+no-account,0,24,all-paid-duly,3757,less100DM,over-seven,4,female-divorced,4,62,0,1,skilled,good,1
+no-account,0,10,all-paid-duly,1418,Between 100 and 500 DM,four-years,3,Single,2,35,0,1,Unskilled,good,1
+no-account,0,6,all-paid-duly,3518,less100DM,four-years,2,Single,3,26,0,1,skilled,good,1
+no-account,0,12,critical,1934,less100DM,over-seven,2,Single,2,26,1,2,skilled,good,1
+less-200DM,0,27,all-paid-duly,8318,less100DM,over-seven,2,female-divorced,4,42,1,2,management,bad,0
+no-account,0,6,critical,1237,Between 100 and 500 DM,four-years,1,female-divorced,1,27,1,2,skilled,good,1
+less-200DM,0,6,all-paid-duly,368,unknown,over-seven,4,Single,4,38,0,1,skilled,good,1
+0DM,1,12,critical,2122,less100DM,four-years,3,Single,2,39,1,2,Unskilled,good,1
+0DM,1,24,all-paid-duly,2996,unknown,four-years,2,Married,4,20,0,1,skilled,bad,0
+less-200DM,0,36,all-paid-duly,9034,Between 100 and 500 DM,one-year,4,Single,1,29,0,1,management,bad,0
+no-account,0,24,critical,1585,less100DM,seven-years,4,Single,3,40,1,2,skilled,good,1
+less-200DM,0,18,all-paid-duly,1301,less100DM,over-seven,4,Married,2,32,0,1,Unskilled,good,1
+over-200DM,0,6,critical,1323,Between 100 and 500 DM,over-seven,2,male-divorced,4,28,1,2,skilled,good,1
+0DM,1,24,all-paid-duly,3123,less100DM,one-year,4,female-divorced,1,27,0,1,skilled,bad,0
+0DM,1,36,all-paid-duly,5493,less100DM,over-seven,2,Single,4,42,0,1,skilled,good,1
+over-200DM,0,9,all-paid-duly,1126,Between 100 and 500 DM,over-seven,2,male-divorced,4,49,0,1,skilled,good,1
+less-200DM,0,24,critical,1216,Between 100 and 500 DM,one-year,4,Single,4,38,1,2,skilled,bad,0
+0DM,1,24,all-paid-duly,1207,less100DM,one-year,4,female-divorced,4,24,0,1,skilled,bad,0
+no-account,0,10,all-paid-duly,1309,unknown,four-years,4,Single,4,27,0,1,Unskilled,bad,0
+over-200DM,0,15,critical,2360,Between 500 and 1000 DM,four-years,2,Single,2,36,0,1,skilled,good,1
+less-200DM,0,15,bank-paid-duly,6850,Between 100 and 500 DM,unemployed,1,Single,2,34,0,1,management,bad,0
+no-account,0,24,all-paid-duly,1413,less100DM,four-years,4,Married,2,28,0,1,skilled,good,1
+no-account,0,39,all-paid-duly,8588,Between 100 and 500 DM,over-seven,4,Single,2,45,0,1,management,good,1
+0DM,1,12,all-paid-duly,759,less100DM,seven-years,4,Single,2,26,0,1,skilled,bad,0
+no-account,0,36,all-paid-duly,4686,less100DM,four-years,2,Single,2,32,0,1,management,good,1
+over-200DM,0,15,all-paid-duly,2687,less100DM,seven-years,2,Single,4,26,0,1,skilled,good,1
+less-200DM,0,12,delay,585,less100DM,four-years,4,Married,4,20,1,2,skilled,good,1
+no-account,0,24,all-paid-duly,2255,unknown,one-year,4,Single,1,54,0,1,skilled,good,1
+0DM,1,6,critical,609,less100DM,seven-years,4,female-divorced,3,37,1,2,skilled,good,1
+0DM,1,6,critical,1361,less100DM,one-year,2,Single,4,40,0,1,Unskilled,good,1
+no-account,0,36,critical,7127,less100DM,one-year,2,female-divorced,4,23,1,2,skilled,bad,0
+0DM,1,6,all-paid-duly,1203,Between 100 and 500 DM,over-seven,3,Single,2,43,0,1,skilled,good,1
+no-account,0,6,critical,700,unknown,over-seven,4,Single,4,36,1,2,skilled,good,1
+no-account,0,24,critical,5507,less100DM,over-seven,3,Single,4,44,1,2,skilled,good,1
+0DM,1,18,all-paid-duly,3190,less100DM,four-years,2,female-divorced,2,24,0,1,skilled,bad,0
+0DM,1,48,all-paid-duly,7119,less100DM,four-years,3,Single,4,53,1,2,skilled,bad,0
+no-account,0,24,all-paid-duly,3488,Between 100 and 500 DM,seven-years,3,female-divorced,4,23,0,1,skilled,good,1
+less-200DM,0,18,all-paid-duly,1113,less100DM,four-years,4,female-divorced,4,26,0,1,Unskilled,good,1
+less-200DM,0,26,all-paid-duly,7966,less100DM,one-year,2,Single,3,30,1,2,skilled,good,1
+no-account,0,15,critical,1532,Between 100 and 500 DM,four-years,4,female-divorced,3,31,0,1,skilled,good,1
+no-account,0,4,critical,1503,less100DM,seven-years,2,Single,1,42,1,2,Unskilled,good,1
+0DM,1,36,all-paid-duly,2302,less100DM,four-years,4,male-divorced,4,31,0,1,skilled,bad,0
+0DM,1,6,all-paid-duly,662,less100DM,one-year,3,Single,4,41,0,1,Unskilled,good,1
+less-200DM,0,36,all-paid-duly,2273,less100DM,seven-years,3,Single,1,32,1,2,skilled,good,1
+less-200DM,0,15,all-paid-duly,2631,Between 100 and 500 DM,four-years,2,female-divorced,4,28,1,2,skilled,bad,0
+no-account,0,12,delay,1503,less100DM,four-years,4,Married,4,41,0,1,skilled,good,1
+no-account,0,24,all-paid-duly,1311,Between 100 and 500 DM,seven-years,4,Married,3,26,0,1,skilled,good,1
+no-account,0,24,all-paid-duly,3105,unknown,one-year,4,Single,2,25,1,2,skilled,good,1
+over-200DM,0,21,critical,2319,less100DM,one-year,2,male-divorced,1,33,0,1,skilled,bad,0
+0DM,1,6,all-paid-duly,1374,unknown,unemployed,4,female-divorced,3,75,0,1,management,good,1
+less-200DM,0,18,critical,3612,less100DM,over-seven,3,female-divorced,4,37,0,1,skilled,good,1
+0DM,1,48,all-paid-duly,7763,less100DM,over-seven,4,Single,4,42,1,1,management,bad,0
+over-200DM,0,18,all-paid-duly,3049,less100DM,one-year,1,female-divorced,1,45,1,1,Unskilled,good,1
+less-200DM,0,12,all-paid-duly,1534,less100DM,one-year,1,Married,1,23,0,1,skilled,bad,0
+no-account,0,24,delay,2032,less100DM,over-seven,4,Single,4,60,1,2,skilled,good,1
+0DM,1,30,all-paid-duly,6350,unknown,over-seven,4,Single,4,31,0,1,skilled,bad,0
+over-200DM,0,18,all-paid-duly,2864,less100DM,four-years,2,Single,1,34,0,1,Unskilled,bad,0
+no-account,0,12,critical,1255,less100DM,over-seven,4,Single,4,61,1,2,Unskilled,good,1
+0DM,1,24,delay,1333,less100DM,unemployed,4,Single,2,43,1,2,skilled,bad,0
+no-account,0,24,critical,2022,less100DM,four-years,4,female-divorced,4,37,0,1,skilled,good,1
+no-account,0,24,all-paid-duly,1552,less100DM,seven-years,3,Single,1,32,1,1,skilled,good,1
+0DM,1,12,bank-paid-duly,626,less100DM,four-years,4,female-divorced,4,24,1,1,Unskilled,bad,0
+no-account,0,48,critical,8858,unknown,seven-years,2,Single,1,35,1,2,skilled,good,1
+no-account,0,12,critical,996,unknown,seven-years,4,female-divorced,4,23,1,2,skilled,good,1
+no-account,0,6,bank-paid-duly,1750,Between 500 and 1000 DM,over-seven,2,Single,4,45,1,1,Unskilled,good,1
+0DM,1,48,all-paid-duly,6999,less100DM,seven-years,1,Married,1,34,1,2,skilled,bad,0
+less-200DM,0,12,critical,1995,Between 100 and 500 DM,one-year,4,Single,1,27,0,1,skilled,good,1
+less-200DM,0,9,all-paid-duly,1199,less100DM,seven-years,4,female-divorced,4,67,1,2,management,good,1
+less-200DM,0,12,all-paid-duly,1331,less100DM,one-year,2,Single,1,22,1,1,skilled,bad,0
+less-200DM,0,18,all-paid-duly,2278,Between 100 and 500 DM,one-year,3,female-divorced,3,28,1,2,skilled,bad,0
+no-account,0,21,all-paid-duly,5003,unknown,four-years,1,female-divorced,4,29,1,2,skilled,bad,0
+0DM,1,24,bank-paid-duly,3552,less100DM,seven-years,3,Single,4,27,1,1,skilled,bad,0
+less-200DM,0,18,critical,1928,less100DM,one-year,2,Single,2,31,1,2,Unskilled,bad,0
+0DM,1,24,all-paid-duly,2964,unknown,over-seven,4,Single,4,49,1,1,skilled,good,1
+0DM,1,24,bank-paid-duly,1546,less100DM,seven-years,4,Single,4,24,1,1,Unskilled,bad,0
+over-200DM,0,6,delay,683,less100DM,one-year,2,female-divorced,1,29,1,1,skilled,good,1
+less-200DM,0,36,all-paid-duly,12389,unknown,four-years,1,Single,4,37,0,1,skilled,bad,0
+less-200DM,0,24,delay,4712,unknown,four-years,4,Single,2,37,1,2,management,good,1
+less-200DM,0,24,delay,1553,Between 100 and 500 DM,seven-years,3,female-divorced,2,23,1,2,skilled,good,1
+0DM,1,12,all-paid-duly,1372,less100DM,seven-years,2,male-divorced,3,36,0,1,skilled,bad,0
+no-account,0,24,critical,2578,over1000DM,over-seven,2,Single,2,34,0,1,skilled,good,1
+less-200DM,0,48,all-paid-duly,3979,unknown,seven-years,4,Single,1,41,1,2,skilled,good,1
+0DM,1,48,all-paid-duly,6758,less100DM,four-years,3,female-divorced,2,31,0,1,skilled,bad,0
+0DM,1,24,all-paid-duly,3234,less100DM,one-year,4,female-divorced,4,23,0,1,Unskilled,bad,0
+no-account,0,30,critical,5954,less100DM,seven-years,3,Single,2,38,0,1,skilled,good,1
+no-account,0,24,all-paid-duly,5433,unknown,unemployed,2,female-divorced,4,26,0,1,management,good,1
+0DM,1,15,all-paid-duly,806,less100DM,four-years,4,female-divorced,4,22,0,1,Unskilled,good,1
+less-200DM,0,9,all-paid-duly,1082,less100DM,over-seven,4,Single,4,27,1,2,Unskilled,good,1
+no-account,0,15,critical,2788,less100DM,seven-years,2,female-divorced,3,24,1,2,skilled,good,1
+less-200DM,0,12,all-paid-duly,2930,less100DM,seven-years,2,female-divorced,1,27,0,1,skilled,good,1
+no-account,0,24,critical,1927,unknown,four-years,3,female-divorced,2,33,1,2,skilled,good,1
+less-200DM,0,36,critical,2820,less100DM,one-year,4,male-divorced,4,27,1,2,skilled,bad,0
+no-account,0,24,all-paid-duly,937,less100DM,one-year,4,Married,3,27,1,2,Unskilled,good,1
+less-200DM,0,18,critical,1056,less100DM,over-seven,3,Single,3,30,1,2,skilled,bad,0
+less-200DM,0,12,critical,3124,less100DM,one-year,1,Single,3,49,1,2,Unskilled,good,1
+no-account,0,9,all-paid-duly,1388,less100DM,four-years,4,female-divorced,2,26,0,1,skilled,good,1
+less-200DM,0,36,all-paid-duly,2384,less100DM,one-year,4,Single,1,33,0,1,Unskilled,bad,0
+no-account,0,12,all-paid-duly,2133,unknown,over-seven,4,female-divorced,4,52,0,1,management,good,1
+0DM,1,18,all-paid-duly,2039,less100DM,four-years,1,female-divorced,4,20,1,1,skilled,bad,0
+0DM,1,9,critical,2799,less100DM,four-years,2,Single,2,36,1,2,skilled,good,1
+0DM,1,12,all-paid-duly,1289,less100DM,four-years,4,Single,1,21,0,1,Unskilled,good,1
+0DM,1,18,all-paid-duly,1217,less100DM,four-years,4,Married,3,47,0,1,Unskilled,bad,0
+0DM,1,12,critical,2246,less100DM,over-seven,3,Single,3,60,1,2,skilled,bad,0
+0DM,1,12,critical,385,less100DM,seven-years,4,female-divorced,3,58,1,4,Unskilled,good,1
+less-200DM,0,24,delay,1965,unknown,four-years,4,female-divorced,4,42,1,2,skilled,good,1
+no-account,0,21,all-paid-duly,1572,over1000DM,over-seven,4,female-divorced,4,36,1,1,Unskilled,good,1
+less-200DM,0,24,all-paid-duly,2718,less100DM,four-years,3,female-divorced,4,20,0,1,Unskilled,bad,0
+0DM,1,24,bank-paid-duly,1358,unknown,over-seven,4,Single,3,40,1,1,management,bad,0
+less-200DM,0,6,bank-paid-duly,931,Between 100 and 500 DM,one-year,1,female-divorced,1,32,1,1,Unskilled,bad,0
+0DM,1,24,all-paid-duly,1442,less100DM,seven-years,4,female-divorced,4,23,1,2,skilled,bad,0
+less-200DM,0,24,all-paid-duly,4241,less100DM,four-years,1,Single,4,36,1,3,Unskilled,bad,0
+no-account,0,18,critical,2775,less100DM,seven-years,2,Single,2,31,1,2,skilled,bad,0
+no-account,0,24,delay,3863,less100DM,four-years,1,Single,2,32,0,1,skilled,good,1
+less-200DM,0,7,all-paid-duly,2329,less100DM,one-year,1,female-divorced,1,45,0,1,skilled,good,1
+less-200DM,0,9,all-paid-duly,918,less100DM,four-years,4,female-divorced,1,30,0,1,skilled,bad,0
+less-200DM,0,24,bank-paid-duly,1837,less100DM,seven-years,4,female-divorced,4,34,1,1,Unskilled,bad,0
+no-account,0,36,all-paid-duly,3349,less100DM,four-years,4,female-divorced,2,28,0,1,management,bad,0
+over-200DM,0,10,all-paid-duly,1275,less100DM,one-year,4,female-divorced,2,23,0,1,skilled,good,1
+0DM,1,24,bank-paid-duly,2828,Between 500 and 1000 DM,four-years,4,Single,4,22,1,1,skilled,good,1
+no-account,0,24,critical,4526,less100DM,four-years,3,Single,2,74,0,1,management,good,1
+less-200DM,0,36,all-paid-duly,2671,Between 100 and 500 DM,four-years,4,female-divorced,4,50,0,1,skilled,bad,0
+no-account,0,18,all-paid-duly,2051,less100DM,one-year,4,Single,1,33,0,1,skilled,good,1
+no-account,0,15,all-paid-duly,1300,unknown,over-seven,4,Single,4,45,1,1,skilled,good,1
+0DM,1,12,all-paid-duly,741,Between 100 and 500 DM,unemployed,4,female-divorced,3,22,0,1,skilled,bad,0
+over-200DM,0,10,all-paid-duly,1240,Between 100 and 500 DM,over-seven,1,female-divorced,4,48,0,1,Unskilled,bad,0
+0DM,1,21,all-paid-duly,3357,over1000DM,one-year,4,female-divorced,2,29,1,1,skilled,good,1
+0DM,1,24,bank-paid-duly,3632,less100DM,four-years,1,female-divorced,4,22,1,1,skilled,good,1
+no-account,0,18,delay,1808,less100DM,seven-years,4,female-divorced,1,22,0,1,skilled,bad,0
+less-200DM,0,48,all-paid-duly,12204,unknown,four-years,2,Single,2,48,1,1,management,good,1
+less-200DM,0,60,delay,9157,unknown,four-years,2,Single,2,27,0,1,management,good,1
+0DM,1,6,critical,3676,less100DM,four-years,1,Single,3,37,1,3,skilled,good,1
+less-200DM,0,30,all-paid-duly,3441,Between 100 and 500 DM,four-years,2,female-divorced,4,21,0,1,skilled,bad,0
+no-account,0,12,all-paid-duly,640,less100DM,four-years,4,male-divorced,2,49,0,1,Unskilled,good,1
+less-200DM,0,21,critical,3652,less100DM,seven-years,2,Single,3,27,1,2,skilled,good,1
+no-account,0,18,critical,1530,less100DM,four-years,3,Single,2,32,1,2,skilled,bad,0
+no-account,0,48,all-paid-duly,3914,unknown,four-years,4,male-divorced,2,38,1,1,skilled,bad,0
+0DM,1,12,all-paid-duly,1858,less100DM,one-year,4,female-divorced,1,22,0,1,skilled,good,1
+0DM,1,18,all-paid-duly,2600,less100DM,four-years,4,Single,4,65,1,2,skilled,bad,0
+no-account,0,15,all-paid-duly,1979,unknown,over-seven,4,Single,2,35,0,1,skilled,good,1
+over-200DM,0,6,all-paid-duly,2116,less100DM,four-years,2,Single,2,41,0,1,skilled,good,1
+less-200DM,0,9,bank-paid-duly,1437,Between 100 and 500 DM,seven-years,2,Single,3,29,0,1,skilled,bad,0
+no-account,0,42,critical,4042,Between 500 and 1000 DM,four-years,4,Single,4,36,1,2,skilled,good,1
+no-account,0,9,all-paid-duly,3832,unknown,over-seven,1,Single,4,64,0,1,Unskilled,good,1
+0DM,1,24,all-paid-duly,3660,less100DM,four-years,2,female-divorced,4,28,0,1,skilled,good,1
+0DM,1,18,bank-paid-duly,1553,less100DM,four-years,4,Single,3,44,1,1,skilled,bad,0
+less-200DM,0,15,all-paid-duly,1444,unknown,one-year,4,Single,1,23,0,1,skilled,good,1
+no-account,0,9,all-paid-duly,1980,less100DM,one-year,2,female-divorced,2,19,1,2,skilled,bad,0
+less-200DM,0,24,all-paid-duly,1355,less100DM,one-year,3,female-divorced,4,25,0,1,Unskilled,bad,0
+no-account,0,12,all-paid-duly,1393,less100DM,over-seven,4,Single,4,47,1,3,skilled,good,1
+no-account,0,24,all-paid-duly,1376,Between 500 and 1000 DM,seven-years,4,female-divorced,1,28,0,1,skilled,good,1
+no-account,0,60,delay,15653,less100DM,seven-years,2,Single,4,21,1,2,skilled,good,1
+no-account,0,12,all-paid-duly,1493,less100DM,one-year,4,female-divorced,3,34,0,1,skilled,good,1
+0DM,1,42,delay,4370,less100DM,seven-years,3,Single,2,26,1,2,skilled,bad,0
+0DM,1,18,all-paid-duly,750,less100DM,unemployed,4,female-divorced,1,27,0,1,Unemployed,bad,0
+less-200DM,0,15,all-paid-duly,1308,less100DM,over-seven,4,Single,4,38,1,2,Unskilled,good,1
+no-account,0,15,all-paid-duly,4623,Between 100 and 500 DM,four-years,3,Single,2,40,0,1,management,bad,0
+no-account,0,24,critical,1851,less100DM,seven-years,4,Married,2,33,1,2,skilled,good,1
+0DM,1,18,critical,1880,less100DM,seven-years,4,Married,1,32,1,2,management,good,1
+no-account,0,36,delay,7980,unknown,one-year,4,Single,4,27,1,2,skilled,bad,0
+0DM,1,30,all-paid-duly,4583,less100DM,four-years,2,male-divorced,2,32,1,2,skilled,good,1
+no-account,0,12,all-paid-duly,1386,Between 500 and 1000 DM,four-years,2,female-divorced,2,26,0,1,skilled,bad,0
+over-200DM,0,24,all-paid-duly,947,less100DM,seven-years,4,Single,3,38,1,1,skilled,bad,0
+0DM,1,12,all-paid-duly,684,less100DM,four-years,4,Single,4,40,0,1,Unskilled,bad,0
+0DM,1,48,all-paid-duly,7476,less100DM,seven-years,4,Single,1,50,0,1,management,good,1
+less-200DM,0,12,all-paid-duly,1922,less100DM,four-years,4,Single,2,37,0,1,Unskilled,bad,0
+0DM,1,24,all-paid-duly,2303,less100DM,over-seven,4,Single,1,45,0,1,skilled,bad,0
+less-200DM,0,36,delay,8086,Between 100 and 500 DM,over-seven,2,Single,4,42,1,4,management,bad,0
+no-account,0,24,critical,2346,less100DM,seven-years,4,Single,3,35,1,2,skilled,good,1
+0DM,1,14,all-paid-duly,3973,less100DM,unemployed,1,Single,4,22,0,1,skilled,good,1
+less-200DM,0,12,all-paid-duly,888,less100DM,over-seven,4,Single,4,41,1,1,Unskilled,bad,0
+no-account,0,48,all-paid-duly,10222,unknown,seven-years,4,Single,3,37,1,1,skilled,good,1
+less-200DM,0,30,all-paid-duly,4221,less100DM,four-years,2,female-divorced,1,28,1,2,skilled,good,1
+less-200DM,0,18,critical,6361,less100DM,over-seven,2,Single,1,41,0,1,skilled,good,1
+over-200DM,0,12,all-paid-duly,1297,less100DM,four-years,3,Married,4,23,0,1,skilled,good,1
+0DM,1,12,all-paid-duly,900,unknown,four-years,4,Married,2,23,0,1,skilled,bad,0
+no-account,0,21,all-paid-duly,2241,less100DM,over-seven,4,Single,2,50,1,2,skilled,good,1
+less-200DM,0,6,delay,1050,less100DM,unemployed,4,Single,1,35,1,2,management,good,1
+over-200DM,0,6,critical,1047,less100DM,four-years,2,female-divorced,4,50,0,1,Unskilled,good,1
+no-account,0,24,critical,6314,less100DM,unemployed,4,Single,2,27,1,2,management,good,1
+less-200DM,0,30,bank-paid-duly,3496,over1000DM,four-years,4,Single,2,34,1,1,skilled,good,1
+no-account,0,48,bank-paid-duly,3609,less100DM,four-years,1,female-divorced,1,27,1,1,skilled,good,1
+0DM,1,12,critical,4843,less100DM,over-seven,3,Single,4,43,1,2,skilled,bad,0
+over-200DM,0,30,critical,3017,less100DM,over-seven,4,Single,4,47,0,1,skilled,good,1
+no-account,0,24,critical,4139,Between 100 and 500 DM,four-years,3,Single,3,27,1,2,Unskilled,good,1
+no-account,0,36,all-paid-duly,5742,Between 100 and 500 DM,seven-years,2,Single,2,31,1,2,skilled,good,1
+no-account,0,60,all-paid-duly,10366,less100DM,over-seven,2,Single,4,42,0,1,management,good,1
+no-account,0,6,critical,2080,Between 500 and 1000 DM,four-years,1,Married,2,24,0,1,skilled,good,1
+no-account,0,21,delay,2580,Between 500 and 1000 DM,one-year,4,Single,2,41,1,1,Unskilled,bad,0
+no-account,0,30,critical,4530,less100DM,seven-years,4,female-divorced,4,26,0,1,management,good,1
+no-account,0,24,critical,5150,less100DM,over-seven,4,Single,4,33,0,1,skilled,good,1
+less-200DM,0,72,all-paid-duly,5595,Between 100 and 500 DM,four-years,2,Married,2,24,0,1,skilled,bad,0
+0DM,1,24,all-paid-duly,2384,less100DM,over-seven,4,Single,4,64,1,1,Unskilled,good,1
+no-account,0,18,all-paid-duly,1453,less100DM,one-year,3,female-divorced,1,26,0,1,skilled,good,1
+no-account,0,6,all-paid-duly,1538,less100DM,one-year,1,female-divorced,2,56,0,1,skilled,good,1
+no-account,0,12,all-paid-duly,2279,unknown,four-years,4,Single,4,37,0,1,skilled,good,1
+no-account,0,15,delay,1478,less100DM,four-years,4,Married,3,33,1,2,skilled,good,1
+no-account,0,24,critical,5103,less100DM,one-year,3,Married,3,47,1,3,skilled,good,1
+less-200DM,0,36,delay,9857,Between 100 and 500 DM,seven-years,1,Single,3,31,1,2,Unskilled,good,1
+no-account,0,60,all-paid-duly,6527,unknown,four-years,4,Single,4,34,0,1,skilled,good,1
+over-200DM,0,10,critical,1347,unknown,seven-years,4,Single,2,27,1,2,skilled,good,1
+less-200DM,0,36,delay,2862,Between 100 and 500 DM,over-seven,4,Single,3,30,0,1,skilled,good,1
+no-account,0,9,all-paid-duly,2753,Between 100 and 500 DM,over-seven,3,Single,4,35,0,1,skilled,good,1
+0DM,1,12,all-paid-duly,3651,over1000DM,four-years,1,Single,3,31,0,1,skilled,good,1
+0DM,1,15,critical,975,less100DM,four-years,2,male-divorced,3,25,1,2,skilled,good,1
+less-200DM,0,15,all-paid-duly,2631,Between 100 and 500 DM,four-years,3,female-divorced,2,25,0,1,Unskilled,good,1
+less-200DM,0,24,all-paid-duly,2896,Between 100 and 500 DM,one-year,2,Single,1,29,0,1,skilled,good,1
+0DM,1,6,critical,4716,unknown,one-year,1,Single,3,44,1,2,Unskilled,good,1
+no-account,0,24,all-paid-duly,2284,less100DM,seven-years,4,Single,2,28,0,1,skilled,good,1
+no-account,0,6,all-paid-duly,1236,Between 500 and 1000 DM,four-years,2,Single,4,50,0,1,skilled,good,1
+less-200DM,0,12,all-paid-duly,1103,less100DM,seven-years,4,Single,3,29,1,2,skilled,good,1
+no-account,0,12,critical,926,less100DM,unemployed,1,female-divorced,2,38,0,1,Unemployed,good,1
+no-account,0,18,critical,1800,less100DM,four-years,4,Single,2,24,1,2,skilled,good,1
+over-200DM,0,15,all-paid-duly,1905,less100DM,over-seven,4,Single,4,40,0,1,management,good,1
+no-account,0,12,all-paid-duly,1123,Between 500 and 1000 DM,four-years,4,female-divorced,4,29,0,1,Unskilled,bad,0
+0DM,1,48,critical,6331,less100DM,over-seven,4,Single,4,46,1,2,skilled,bad,0
+over-200DM,0,24,all-paid-duly,1377,Between 100 and 500 DM,over-seven,4,female-divorced,2,47,0,1,skilled,good,1
+less-200DM,0,30,delay,2503,Between 100 and 500 DM,over-seven,4,Single,2,41,1,2,skilled,good,1
+less-200DM,0,27,all-paid-duly,2528,less100DM,one-year,4,female-divorced,1,32,0,1,skilled,good,1
+no-account,0,15,all-paid-duly,5324,Between 500 and 1000 DM,over-seven,1,female-divorced,4,35,0,1,skilled,good,1
+less-200DM,0,48,all-paid-duly,6560,Between 100 and 500 DM,seven-years,3,Single,2,24,0,1,skilled,bad,0
+less-200DM,0,12,all-paid-duly,2969,less100DM,one-year,4,female-divorced,3,25,1,2,skilled,bad,0
+less-200DM,0,9,all-paid-duly,1206,less100DM,over-seven,4,female-divorced,4,25,0,1,skilled,good,1
+less-200DM,0,9,all-paid-duly,2118,less100DM,four-years,2,Single,2,37,0,1,Unskilled,good,1
+no-account,0,18,critical,629,Between 500 and 1000 DM,over-seven,4,Single,3,32,1,2,management,good,1
+0DM,1,6,bank-paid-duly,1198,less100DM,over-seven,4,female-divorced,4,35,0,1,skilled,bad,0
+no-account,0,21,all-paid-duly,2476,unknown,over-seven,4,Single,4,46,0,1,management,good,1
+0DM,1,9,critical,1138,less100DM,four-years,4,Single,4,25,1,2,Unskilled,good,1
+less-200DM,0,60,all-paid-duly,14027,less100DM,seven-years,4,Single,2,27,0,1,management,bad,0
+no-account,0,30,critical,7596,unknown,over-seven,1,Single,4,63,1,2,skilled,good,1
+no-account,0,30,critical,3077,unknown,over-seven,3,Single,2,40,1,2,skilled,good,1
+no-account,0,18,all-paid-duly,1505,less100DM,four-years,4,Single,2,32,0,1,management,good,1
+over-200DM,0,24,critical,3148,unknown,four-years,3,Single,2,31,1,2,skilled,good,1
+less-200DM,0,20,all-paid-duly,6148,Between 100 and 500 DM,over-seven,3,Married,4,31,1,2,skilled,good,1
+over-200DM,0,9,all-paid-duly,1337,less100DM,one-year,4,Single,2,34,1,2,management,bad,0
+less-200DM,0,6,bank-paid-duly,433,over1000DM,one-year,4,female-divorced,2,24,1,1,skilled,bad,0
+0DM,1,12,all-paid-duly,1228,less100DM,four-years,4,female-divorced,2,24,0,1,Unskilled,bad,0
+less-200DM,0,9,all-paid-duly,790,Between 500 and 1000 DM,four-years,4,female-divorced,3,66,0,1,Unskilled,good,1
+no-account,0,27,all-paid-duly,2570,less100DM,four-years,3,female-divorced,3,21,0,1,skilled,bad,0
+no-account,0,6,critical,250,over1000DM,four-years,2,female-divorced,2,41,1,2,Unskilled,good,1
+no-account,0,15,critical,1316,Between 500 and 1000 DM,four-years,2,Married,2,47,1,2,Unskilled,good,1
+0DM,1,18,all-paid-duly,1882,less100DM,four-years,4,female-divorced,4,25,1,2,skilled,bad,0
+less-200DM,0,48,bank-paid-duly,6416,less100DM,over-seven,4,female-divorced,3,59,0,1,skilled,bad,0
+over-200DM,0,24,critical,1275,over1000DM,four-years,2,male-divorced,4,36,1,2,skilled,good,1
+less-200DM,0,24,delay,6403,less100DM,one-year,1,Single,2,33,0,1,skilled,good,1
+0DM,1,24,all-paid-duly,1987,less100DM,four-years,2,Single,4,21,0,1,Unskilled,bad,0
+less-200DM,0,8,all-paid-duly,760,less100DM,seven-years,4,female-divorced,2,44,0,1,Unskilled,good,1
+no-account,0,24,all-paid-duly,2603,over1000DM,four-years,2,female-divorced,4,28,0,1,skilled,good,1
+no-account,0,4,critical,3380,less100DM,seven-years,1,female-divorced,1,37,0,1,skilled,good,1
+less-200DM,0,36,bank-paid-duly,3990,unknown,one-year,3,female-divorced,2,29,1,1,Unemployed,good,1
+less-200DM,0,24,all-paid-duly,11560,less100DM,four-years,1,female-divorced,4,23,1,2,management,bad,0
+0DM,1,18,all-paid-duly,4380,Between 100 and 500 DM,four-years,3,Single,4,35,0,1,Unskilled,good,1
+no-account,0,6,critical,6761,less100DM,seven-years,1,Single,3,45,1,2,management,good,1
+less-200DM,0,30,all-paid-duly,4280,Between 100 and 500 DM,four-years,4,female-divorced,4,26,1,2,Unskilled,bad,0
+0DM,1,24,bank-paid-duly,2325,Between 100 and 500 DM,seven-years,2,Single,3,32,1,1,skilled,good,1
+less-200DM,0,10,bank-paid-duly,1048,less100DM,four-years,4,Single,4,23,1,1,Unskilled,good,1
+no-account,0,21,all-paid-duly,3160,unknown,over-seven,4,Single,3,41,0,1,skilled,good,1
+0DM,1,24,bank-paid-duly,2483,Between 500 and 1000 DM,four-years,4,Single,4,22,1,1,skilled,good,1
+0DM,1,39,critical,14179,unknown,seven-years,4,Single,4,30,1,2,management,good,1
+0DM,1,13,critical,1797,less100DM,one-year,3,Single,1,28,1,2,Unskilled,good,1
+0DM,1,15,all-paid-duly,2511,less100DM,unemployed,1,female-divorced,4,23,0,1,skilled,good,1
+0DM,1,12,all-paid-duly,1274,less100DM,one-year,3,female-divorced,1,37,0,1,Unskilled,bad,0
+no-account,0,21,all-paid-duly,5248,unknown,four-years,1,Single,3,26,0,1,skilled,good,1
+no-account,0,15,all-paid-duly,3029,less100DM,seven-years,2,Single,2,33,0,1,skilled,good,1
+0DM,1,6,all-paid-duly,428,less100DM,over-seven,2,female-divorced,1,49,1,1,skilled,good,1
+0DM,1,18,all-paid-duly,976,less100DM,one-year,1,female-divorced,2,23,0,1,Unskilled,bad,0
+less-200DM,0,12,all-paid-duly,841,Between 100 and 500 DM,seven-years,2,female-divorced,4,23,0,1,Unskilled,good,1
+no-account,0,30,critical,5771,less100DM,seven-years,4,female-divorced,2,25,1,2,skilled,good,1
+no-account,0,12,delay,1555,over1000DM,over-seven,4,Single,4,55,1,2,skilled,bad,0
+0DM,1,24,all-paid-duly,1285,unknown,seven-years,4,female-divorced,4,32,0,1,skilled,bad,0
+over-200DM,0,6,critical,1299,less100DM,four-years,1,Single,1,74,1,3,Unemployed,good,1
+over-200DM,0,15,critical,1271,unknown,four-years,3,Single,4,39,1,2,skilled,bad,0
+no-account,0,24,all-paid-duly,1393,less100DM,four-years,2,Single,2,31,0,1,skilled,good,1
+0DM,1,12,critical,691,less100DM,over-seven,4,Single,3,35,1,2,skilled,bad,0
+no-account,0,15,critical,5045,unknown,over-seven,1,female-divorced,4,59,0,1,skilled,good,1
+0DM,1,18,critical,2124,less100DM,four-years,4,female-divorced,4,24,1,2,skilled,bad,0
+0DM,1,12,all-paid-duly,2214,less100DM,four-years,4,Single,3,24,0,1,Unskilled,good,1
+no-account,0,21,critical,12680,unknown,over-seven,4,Single,4,30,0,1,management,bad,0
+no-account,0,24,critical,2463,Between 100 and 500 DM,seven-years,4,Married,3,27,1,2,skilled,good,1
+less-200DM,0,12,all-paid-duly,1155,less100DM,over-seven,3,Married,3,40,1,2,Unskilled,good,1
+0DM,1,30,all-paid-duly,3108,less100DM,one-year,2,male-divorced,4,31,0,1,Unskilled,bad,0
+no-account,0,10,all-paid-duly,2901,unknown,one-year,1,female-divorced,4,31,0,1,skilled,good,1
+less-200DM,0,12,critical,3617,less100DM,over-seven,1,Single,4,28,1,3,skilled,good,1
+no-account,0,12,critical,1655,less100DM,over-seven,2,Single,4,63,1,2,Unskilled,good,1
+0DM,1,24,all-paid-duly,2812,unknown,over-seven,2,female-divorced,4,26,0,1,skilled,good,1
+0DM,1,36,critical,8065,less100DM,four-years,3,female-divorced,2,25,1,2,management,bad,0
+no-account,0,21,critical,3275,less100DM,over-seven,1,Single,4,36,0,1,management,good,1
+no-account,0,24,critical,2223,Between 100 and 500 DM,over-seven,4,Single,4,52,1,2,skilled,good,1
+over-200DM,0,12,critical,1480,Between 500 and 1000 DM,unemployed,2,Single,4,66,1,3,Unemployed,good,1
+0DM,1,24,all-paid-duly,1371,unknown,four-years,4,female-divorced,4,25,0,1,skilled,bad,0
+no-account,0,36,critical,3535,less100DM,seven-years,4,Single,4,37,1,2,skilled,good,1
+0DM,1,18,all-paid-duly,3509,less100DM,seven-years,4,female-divorced,1,25,0,1,skilled,good,1
+no-account,0,36,critical,5711,over1000DM,over-seven,4,Single,2,38,1,2,management,good,1
+less-200DM,0,18,all-paid-duly,3872,less100DM,unemployed,2,female-divorced,4,67,0,1,skilled,good,1
+less-200DM,0,39,critical,4933,less100DM,seven-years,2,Single,2,25,1,2,skilled,bad,0
+no-account,0,24,critical,1940,over1000DM,over-seven,4,Single,4,60,0,1,skilled,good,1
+less-200DM,0,12,all-paid-duly,1410,less100DM,four-years,2,Single,2,31,0,1,Unskilled,good,1
+less-200DM,0,12,all-paid-duly,836,Between 100 and 500 DM,one-year,4,female-divorced,2,23,1,1,Unskilled,bad,0
+less-200DM,0,20,all-paid-duly,6468,unknown,unemployed,1,male-divorced,4,60,0,1,management,good,1
+less-200DM,0,18,all-paid-duly,1941,over1000DM,four-years,4,Single,2,35,0,1,Unskilled,good,1
+no-account,0,22,all-paid-duly,2675,Between 500 and 1000 DM,over-seven,3,Single,4,40,0,1,skilled,good,1
+no-account,0,48,critical,2751,unknown,over-seven,4,Single,3,38,1,2,skilled,good,1
+less-200DM,0,48,delay,6224,less100DM,over-seven,4,Single,4,50,0,1,skilled,bad,0
+0DM,1,40,critical,5998,less100DM,four-years,4,Single,3,27,1,1,skilled,bad,0
+less-200DM,0,21,all-paid-duly,1188,less100DM,over-seven,2,female-divorced,4,39,0,1,skilled,bad,0
+no-account,0,24,all-paid-duly,6313,unknown,over-seven,3,Single,4,41,0,1,management,good,1
+no-account,0,6,critical,1221,unknown,four-years,1,Married,2,27,1,2,skilled,good,1
+over-200DM,0,24,all-paid-duly,2892,less100DM,over-seven,3,male-divorced,4,51,0,1,skilled,good,1
+no-account,0,24,all-paid-duly,3062,Between 500 and 1000 DM,over-seven,4,Single,3,32,0,1,skilled,good,1
+no-account,0,9,all-paid-duly,2301,Between 100 and 500 DM,one-year,2,female-divorced,4,22,0,1,skilled,good,1
+0DM,1,18,all-paid-duly,7511,unknown,over-seven,1,Single,4,51,0,1,skilled,bad,0
+no-account,0,12,critical,1258,less100DM,one-year,2,female-divorced,4,22,1,2,Unskilled,good,1
+no-account,0,24,delay,717,unknown,over-seven,4,Married,4,54,1,2,skilled,good,1
+less-200DM,0,9,all-paid-duly,1549,unknown,one-year,4,Single,2,35,0,1,Unemployed,good,1

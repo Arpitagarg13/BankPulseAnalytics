@@ -1,7 +1,10 @@
-
-streamlit
-pandas
-numpy
-plotly
-yfinance
-arch
+streamlit>=1.50
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+plotly>=5.20
+yfinance>=0.2.54
+statsmodels>=0.14.2
+arch>=6.3
+scikit-learn>=1.4
+matplotlib>=3.8

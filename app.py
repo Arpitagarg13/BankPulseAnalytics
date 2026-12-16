@@ -1,11 +1,10 @@
-
 import streamlit as st
 
-from modules import moving_averages
-from modules import garch
-from modules import algorithmic_trading
-from modules import portfolio
-from modules import analytics
+from modules import (algorithmic_trading, ardl, bank_overview, credit_ml,
+                     investor_advice, portfolio)
+from modules.common import footer
+from utils.config import (APP_NAME, APP_TAGLINE, ASSIGNED_BANK, BANKS, COURSE, GITHUB_URL,
+                          GROUP_MEMBERS, GROUP_NAME, MENTOR, SCHOOL, UNIVERSITY)
 
 
 # ============================================================
@@ -13,8 +12,8 @@ from modules import analytics
 # ============================================================
 
 st.set_page_config(
-    page_title="FINA Template",
-    page_icon="📊",
+    page_title=f"{APP_NAME} | {GROUP_NAME} | NMIMS Bengaluru",
+    page_icon="🏦",
     layout="wide"
 )
 
@@ -23,8 +22,8 @@ st.set_page_config(
 # ============================================================
 
 
-st.sidebar.title("FINA")
-st.sidebar.caption("Financial Analytics")
+st.sidebar.title(f"🏦 {APP_NAME}")
+st.sidebar.caption(f"{GROUP_NAME} · {SCHOOL}")
 
 # ============================================================
 # ########## MAKE CHANGES HERE: PAGE NAVIGATION ##########
@@ -32,14 +31,15 @@ st.sidebar.caption("Financial Analytics")
 
 pages = {
     "Home": None,
-    "Portfolio Analysis": portfolio.render,
-    "GARCH Modelling": garch.render,
+    "Bank Overview (As-Is)": bank_overview.render,
+    "Portfolio Optimisation": portfolio.render,
+    "ARDL — Short & Long Run": ardl.render,
     "Algorithmic Trading": algorithmic_trading.render,
-    "Moving Averages": moving_averages.render,
-    "Financial Analytics": analytics.render
+    "German Credit ML": credit_ml.render,
+    "Investor Advice": investor_advice.render,
 }
 
-selected_page = st.sidebar.selectbox(
+selected_page = st.sidebar.radio(
     "Navigate",
     list(pages.keys())
 )
@@ -48,53 +48,83 @@ selected_page = st.sidebar.selectbox(
 # ########## END CUSTOMIZATION ZONE ##########
 # ============================================================
 
+st.sidebar.divider()
+st.sidebar.toggle(
+    "Offline mode (use saved data)", key="offline_mode",
+    help="Skip the live Yahoo Finance download and use the CSV snapshot in /data."
+)
+if st.sidebar.button("🔄 Refresh market data"):
+    st.cache_data.clear()
+    st.rerun()
+st.sidebar.divider()
+st.sidebar.markdown(f"**Mentor:** {MENTOR}")
+st.sidebar.markdown("**Team:**\n" + "\n".join(f"- {n} ({r})" for r, n in GROUP_MEMBERS))
+st.sidebar.markdown(f"[GitHub repository]({GITHUB_URL})")
+
 
 if selected_page == "Home":
 
-    st.title("FINA | Financial Analytics")
-
-    st.write(
-        "A simple, interactive financial analytics application "
-        "built using Python and Streamlit."
+    st.markdown(
+        f"""
+        <div style="padding:1.4rem 1.6rem;border-radius:14px;
+                    background:linear-gradient(120deg,#0b2a4a 0%,#14508a 100%);color:white;">
+          <div style="font-size:0.85rem;letter-spacing:.08em;opacity:.8;">{UNIVERSITY.upper()} · {SCHOOL.upper()}</div>
+          <div style="font-size:2.4rem;font-weight:700;margin:.2rem 0;">{APP_NAME}</div>
+          <div style="font-size:1.1rem;opacity:.95;">{APP_TAGLINE}</div>
+          <div style="margin-top:.8rem;font-size:.95rem;opacity:.9;">
+            {COURSE} · {GROUP_NAME} · Mentor: <b>{MENTOR}</b>
+          </div>
+        </div>
+        """,
+        unsafe_allow_html=True,
     )
 
-    st.divider()
+    st.write("")
+    a, b = st.columns([2, 1])
+    with a:
+        st.subheader("Banks analysed")
+        st.write(
+            " · ".join(f"**{n}**" + (" *(assigned bank)*" if t == ASSIGNED_BANK else "") for t, n in BANKS.items())
+        )
+        st.write(
+            "Daily prices from January 2021 to date (Yahoo Finance), with the Nifty 50, Nifty Bank, "
+            "USD/INR, Brent crude and India VIX as market and macro factors."
+        )
+    with b:
+        st.subheader("Team")
+        st.dataframe(
+            {"Roll No.": [r for r, _ in GROUP_MEMBERS], "Name": [n for _, n in GROUP_MEMBERS]},
+            hide_index=True, width="stretch",
+        )
 
-    st.subheader("Available Modules")
+    st.divider()
+    st.subheader("Modules")
 
     col1, col2, col3 = st.columns(3)
-
     with col1:
-        st.markdown("### 📈 Portfolio")
-        st.write("Explore portfolio allocation and returns.")
-
+        st.markdown("### 🏦 Bank Overview")
+        st.write("As-is report: returns, risk, VaR/ES, beta and GARCH volatility for each bank.")
     with col2:
-        st.markdown("### 📉 GARCH")
-        st.write("Estimate and visualize financial volatility.")
-
+        st.markdown("### 📈 Portfolio")
+        st.write("Min-risk, max-Sharpe and max-return portfolios, efficient frontier and economic-event impact.")
     with col3:
-        st.markdown("### 🤖 Algorithmic Trading")
-        st.write("Experiment with rule-based trading strategies.")
+        st.markdown("### ⏳ ARDL")
+        st.write("Short-run and long-run dependency on macro factors, 1-year vs 5-year, with Koyck λ and Granger tests.")
 
     col4, col5, col6 = st.columns(3)
-
     with col4:
-        st.markdown("### 📊 Moving Averages")
-        st.write("Explore SMA indicators and price trends.")
-
+        st.markdown("### 🤖 Algo Trading")
+        st.write("SMA 12/26, MACD, RSI and volume strategies, backtested per bank and as a 4-bank algo portfolio.")
     with col5:
-        st.markdown("### 🔍 Analytics")
-        st.write("Explore descriptive statistics and correlations.")
-
+        st.markdown("### 🧠 Credit ML")
+        st.write("German Credit: Logistic Regression vs Decision Tree vs Random Forest.")
     with col6:
-        st.markdown("### 🛠️ Open Source")
-        st.write("Fork the project and customize your own modules.")
+        st.markdown("### 💡 Investor Advice")
+        st.write("A scorecard that turns all the evidence into a recommendation.")
 
     st.divider()
-
-    st.info(
-        "Select a module from the sidebar to get started."
-    )
+    st.info("Select a module from the sidebar to get started.")
+    footer()
 
 else:
 
