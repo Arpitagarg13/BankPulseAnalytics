@@ -20,7 +20,7 @@ GROUP_MEMBERS = [
     ("G054", "Sunayana K"),
     ("G021", "Gayathri Prakash"),
 ]
-GITHUB_URL = "https://github.com/<your-username>/bankpulse-analytics"   # <-- edit after creating repo
+GITHUB_URL = "https://github.com/Arpitagarg13/BankPulseAnalytics"   # <-- edit after creating repo
 
 # ----------------------------------------------------------------------------
 # BANKS  (Yahoo Finance NSE tickers)
