@@ -107,8 +107,13 @@ def render():
     cols = st.columns(3)
     for col, (m, d) in zip(cols, r["models"].items()):
         p = d["p_up_tomorrow"]
-        col.metric(m, f"{p:.0%} chance of a rise", "Bullish" if p >= 0.55 else ("Bearish" if p <= 0.45 else "Neutral"),
-                   delta_color="normal" if p >= 0.55 else ("inverse" if p <= 0.45 else "off"))
+        col.metric(f"{m} — probability of a rise", f"{p:.0%}")
+        if p >= 0.55:
+            col.markdown(":green-background[▲ Bullish]")
+        elif p <= 0.45:
+            col.markdown(":red-background[▼ Bearish]")
+        else:
+            col.markdown(":gray-background[● Neutral (45–55%)]")
     st.warning("Given the near-random test AUCs above, treat these probabilities as weak signals, not forecasts.")
 
     st.subheader("4 · What this means for investors")
