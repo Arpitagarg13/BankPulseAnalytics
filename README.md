@@ -10,7 +10,7 @@ Financial Analytics project · MBA Trimester V · **School of Business Managemen
 | **Mentor** | Dr. Neha Chhabra Roy |
 | **Team** | Aarushi Chand (G002) · Preethi Jain (G038) · Arpita Garg (G012) · Sunayana K (G054) · Gayathri Prakash (G021) |
 | **Banks** | **Bandhan Bank** (assigned) · ICICI Bank · Kotak Mahindra Bank · Axis Bank |
-| **Live app** | `https://<your-app>.streamlit.app` ← paste after deploying |
+| **Live app** | https://bankpulseanalytics-nmims.streamlit.app/ 
 
 Built on the class template [`JOS-RE/fin-app-tutorial`](https://github.com/JOS-RE/fin-app-tutorial) (Streamlit + Yahoo Finance).
 
