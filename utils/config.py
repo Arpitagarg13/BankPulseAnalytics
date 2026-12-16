@@ -8,6 +8,7 @@ Edit the branding block below (app name, group, mentor) — every page reads fro
 # ----------------------------------------------------------------------------
 APP_NAME = "BankPulse Analytics"
 APP_TAGLINE = "Banking Stocks Reliability in Trading — Application of Analytics"
+UNIVERSITY = "SVKM's NMIMS"
 SCHOOL = "School of Business Management (SBM), NMIMS Bengaluru"
 COURSE = "Financial Analytics — MBA, Trimester V"
 GROUP_NAME = "Group 10"
